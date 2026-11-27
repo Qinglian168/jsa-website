@@ -2,6 +2,14 @@ import type { NewsItem, SiteSettings, ProductCategory } from "./types";
 
 export const INITIAL_NEWS: NewsItem[] = [
   {
+    id: "15",
+    date: "November 27, 2026",
+    title: "Lean Leaves, In-Package Optics and a Live Compliance Deadline: November 27, 2026 Enterprise ICT Briefing",
+    excerpt: "Cisco and Meta publish EVPN Subnet Slicing to the IETF, cutting remote IP host state at each access leaf roughly 100-fold by moving host routes to aggregation anchor groups, with Catalyst early field trials in January 2027 and IOS XE 27.1.1 around March-April 2027 on 9300, 9400, 9500-H and 9600 with Supervisor 1. NVIDIA and Lambda run co-packaged optics in production across 10,000+ Blackwell Ultra GPUs at QScale Quebec, with optical engines at 36 degrees Celsius against 51 for pluggables. Arista guides fiscal 2027 to $18.5 billion with AI fabrics at $7 billion against $2 billion for campus, TrendForce sizes 2027 AI networking at $279.8 billion, and EU Cyber Resilience Act Article 14 reporting has been enforceable since September 11, 2026 while EN 40000-1-1 and EN 40000-1-2 were published on November 19 - with procurement guidance for Europe, the USA, Germany, the UK, Malaysia, Indonesia, Nigeria, Kenya and South Africa.",
+    slug: "campus-fabric-slicing-cpo-optics-network-switch-2027",
+    published: true,
+  },
+  {
     id: "14",
     date: "November 20, 2026",
     title: "45-Week GPU Lead Times, Quadrupled DRAM, and a $390 Billion Supply Bet: November 20, 2026 Enterprise ICT Briefing",
