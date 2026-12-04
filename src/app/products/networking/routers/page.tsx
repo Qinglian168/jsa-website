@@ -2,7 +2,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Enterprise Routers - Cisco, Huawei, H3C, Juniper | JSA Solution",
+  title: "Enterprise Routers - Cisco, Huawei, H3C, Juniper",
   description: "Enterprise and service provider routers: branch routers, edge routers, SD-WAN, core routers from Cisco, Huawei, H3C, Juniper. Authorized distributor with global delivery.",
   alternates: { canonical: "/products/networking/routers" },
 };

@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Networking Equipment - Switches, Routers, Firewalls & More | JSA Solution",
+  title: "Networking Equipment - Switches, Routers, Firewalls & More",
   description:
     "Complete enterprise networking solutions: switches, routers, firewalls, video surveillance, wireless, servers & storages, unified communications, UPS & KVM. From Cisco, Huawei, H3C, Juniper, Fortinet, and 50+ brands.",
   alternates: { canonical: "/products/networking" },

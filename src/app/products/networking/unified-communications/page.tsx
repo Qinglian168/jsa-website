@@ -2,7 +2,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Unified Communications - IP PBX, Phones, Video Conferencing | JSA Solution",
+  title: "Unified Communications - IP PBX, Phones, Video Conferencing",
   description: "Complete unified communications solutions: IP PBX, IP phones, video conferencing, and smart interactive displays from Yealink, Poly, MAXHUB, Horion, Grandstream, Yeastar. VoIP and collaboration equipment distributor.",
   alternates: { canonical: "/products/networking/unified-communications" },
   openGraph: {

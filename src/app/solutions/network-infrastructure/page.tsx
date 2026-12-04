@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SolutionPage } from "@/components/SolutionPage";
 
 export const metadata: Metadata = {
-  title: "Network Infrastructure Solution - Structured Cabling, Racks, Power & Cooling | JSA Solution",
+  title: "Network Infrastructure Solution - Structured Cabling, Racks, Power & Cooling",
   description:
     "Physical network infrastructure: Cat6A/OM4 structured cabling, rack and cabinet design, PDU and UPS sizing, PoE budget planning and labeled cable management. Delivered with certification and documentation.",
   keywords: [
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/solutions/network-infrastructure" },
   openGraph: {
-    title: "Network Infrastructure Solution - Cabling, Racks & Power | JSA Solution",
+    title: "Network Infrastructure Solution - Cabling, Racks & Power",
     description:
       "Structured cabling, rack design, power distribution and physical-layer documentation delivered to standards, with every link certified before handover.",
     url: "https://jsasolution.com/solutions/network-infrastructure",

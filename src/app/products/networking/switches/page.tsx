@@ -2,7 +2,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Network Switches - Cisco, Huawei, H3C, Ruijie | JSA Solution",
+  title: "Network Switches - Cisco, Huawei, H3C, Ruijie",
   description: "Enterprise network switches: Layer 2/3 managed, PoE, 10G/25G/100G data center switches from Cisco, Huawei, H3C, Ruijie. Authorized distributor.",
   alternates: { canonical: "/products/networking/switches" },
 };

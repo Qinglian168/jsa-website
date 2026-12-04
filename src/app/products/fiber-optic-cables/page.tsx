@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { CategoryPage } from "@/components/CategoryPage";
 
 export const metadata: Metadata = {
-  title: "Fiber Optic Cables - Patch Cords, MTP/MPO, Pigtails, Enclosures | JSA Solution",
+  title: "Fiber Optic Cables - Patch Cords, MTP/MPO, Pigtails, Enclosures",
   description:
     "Premium fiber optic cables: single-mode/multi-mode patch cords, MTP/MPO trunks, pigtails, adapters, and fiber enclosures for data centers. Corning, CommScope, FS, Panduit.",
   alternates: { canonical: "/products/fiber-optic-cables" },

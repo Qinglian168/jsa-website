@@ -10,14 +10,14 @@ const brands = [
 ];
 
 const productLinks = [
-  { href: "/products/router", label: "Routers" },
-  { href: "/products/switch", label: "Switches" },
+  { href: "/products/networking/routers", label: "Routers" },
+  { href: "/products/networking/switches", label: "Switches" },
   { href: "/products/networking/firewalls", label: "Firewalls" },
-  { href: "/products/wireless-ap", label: "Wireless" },
+  { href: "/products/networking/wireless", label: "Wireless" },
   { href: "/products/ai-workstation", label: "AI Workstation" },
   { href: "/products/networking/unified-communications", label: "Unified Comms" },
-  { href: "/products/ai-server", label: "Servers" },
-  { href: "/products/networking/servers-storages", label: "Storages" },
+  { href: "/products/networking/servers-storages", label: "Servers & Storages" },
+  { href: "/products/smart-conference", label: "Smart Conference" },
 ];
 
 const solutionLinks = [

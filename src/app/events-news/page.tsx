@@ -5,7 +5,7 @@ import { INITIAL_NEWS } from "@/lib/admin/data";
 import type { NewsItem } from "@/lib/admin/types";
 
 export const metadata: Metadata = {
-  title: "Events & News - Network Equipment Industry Updates | JSA Solution",
+  title: "Events & News - Network Equipment Industry Updates",
   description: "Latest events, product updates, and industry news from JSA Solution. Stay informed about Cisco, Huawei, Fortinet, H3C networking innovations and AI-ready infrastructure trends.",
   alternates: { canonical: "/events-news" },
   openGraph: {

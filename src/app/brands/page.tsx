@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Authorized Brand Partners - 50+ Global Network Equipment Brands | JSA Solution",
+  title: "Authorized Brand Partners - 50+ Global Network Equipment Brands",
   description:
     "JSA Solution is an authorized distributor of 50+ global network equipment brands: Cisco, Huawei, H3C, Juniper, Aruba, Ruckus, Fortinet, NVIDIA, Dell, HPE, Intel, Yealink, Poly, MAXHUB, Horion, Grandstream, and more. Genuine products with full warranty.",
   alternates: { canonical: "/brands" },

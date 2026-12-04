@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SolutionPage } from "@/components/SolutionPage";
 
 export const metadata: Metadata = {
-  title: "Firewall & Network Security Solution - NGFW, VPN, Zero Trust | JSA Solution",
+  title: "Firewall & Network Security Solution - NGFW, VPN, Zero Trust",
   description:
     "Enterprise firewall and network security solutions: next-generation firewalls, IPS/IDS, zero-trust network access, SSL inspection and 24/7 monitoring. Authorized supply of Fortinet, Palo Alto, Huawei, Sangfor and Hillstone. Free security assessment.",
   keywords: [
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/solutions/firewall-security" },
   openGraph: {
-    title: "Firewall & Network Security Solution | JSA Solution",
+    title: "Firewall & Network Security Solution",
     description:
       "Next-generation firewalls, IPS/IDS, zero-trust access and security operations, designed and deployed by JSA Solution across 80+ countries.",
     url: "https://jsasolution.com/solutions/firewall-security",

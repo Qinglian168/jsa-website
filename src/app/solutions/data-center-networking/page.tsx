@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SolutionPage } from "@/components/SolutionPage";
 
 export const metadata: Metadata = {
-  title: "Data Center Networking Solution - Spine-Leaf, VXLAN, 400G & AI Fabric | JSA Solution",
+  title: "Data Center Networking Solution - Spine-Leaf, VXLAN, 400G & AI Fabric",
   description:
     "Data center network design and delivery: spine-leaf architecture, VXLAN/EVPN overlays, 25G/100G/400G switching and lossless RoCE fabrics for GPU clusters. Authorized supply from Cisco, NVIDIA, Huawei, H3C and Arista.",
   keywords: [
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/solutions/data-center-networking" },
   openGraph: {
-    title: "Data Center Networking Solution - Spine-Leaf & AI Fabric | JSA Solution",
+    title: "Data Center Networking Solution - Spine-Leaf & AI Fabric",
     description:
       "Spine-leaf fabrics, VXLAN overlays and lossless RoCE networks for GPU clusters, designed and delivered with authorized multi-vendor supply.",
     url: "https://jsasolution.com/solutions/data-center-networking",

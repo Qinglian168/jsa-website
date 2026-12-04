@@ -2,7 +2,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Network Firewalls - Fortinet, Hillstone, Sangfor, Cisco | JSA Solution",
+  title: "Network Firewalls - Fortinet, Hillstone, Sangfor, Cisco",
   description: "Next-generation firewalls, UTM, IPS from Fortinet, Hillstone, Sangfor, Cisco, Huawei. Enterprise network security solutions with SD-WAN and zero-trust.",
   alternates: { canonical: "/products/networking/firewalls" },
 };

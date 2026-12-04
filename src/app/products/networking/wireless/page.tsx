@@ -2,7 +2,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Wireless APs & Controllers - Aruba, Ruckus, Huawei, H3C | JSA Solution",
+  title: "Wireless APs & Controllers - Aruba, Ruckus, Huawei, H3C",
   description: "Enterprise WiFi 6/7 access points, wireless controllers, outdoor APs from Aruba, Ruckus, Huawei, H3C, Ubiquiti. High-density wireless coverage solutions.",
   alternates: { canonical: "/products/networking/wireless" },
 };

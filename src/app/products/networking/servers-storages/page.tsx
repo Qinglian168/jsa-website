@@ -2,7 +2,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Servers & Storages - Dell, HPE, QNAP, Synology | JSA Solution",
+  title: "Servers & Storages - Dell, HPE, QNAP, Synology",
   description: "Rack servers, GPU servers, NAS/SAN storage from Dell, HPE, QNAP, Synology, Seagate. Enterprise computing and storage solutions with global delivery.",
   alternates: { canonical: "/products/networking/servers-storages" },
 };

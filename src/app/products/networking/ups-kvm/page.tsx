@@ -2,7 +2,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "UPS & KVM Switches - APC, Vertiv, Raritan | JSA Solution",
+  title: "UPS & KVM Switches - APC, Vertiv, Raritan",
   description: "UPS power protection, KVM switches, PDU from APC, Vertiv, Raritan. Complete power management and server console solutions for data centers.",
   alternates: { canonical: "/products/networking/ups-kvm" },
 };

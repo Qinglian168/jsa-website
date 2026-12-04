@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { CategoryPage } from "@/components/CategoryPage";
 
 export const metadata: Metadata = {
-  title: "Optical Transceivers - SFP, SFP+, QSFP28, QSFP-DD Modules | JSA Solution",
+  title: "Optical Transceivers - SFP, SFP+, QSFP28, QSFP-DD Modules",
   description:
     "High-quality optical transceivers: SFP, SFP+, QSFP28, QSFP-DD modules compatible with Cisco, Huawei, H3C, Juniper. Genuine and third-party options with lifetime warranty.",
   alternates: { canonical: "/products/optical-transceivers" },

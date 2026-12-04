@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "FAQ - Network Equipment Shipping, Warranty, Pricing | JSA Solution",
+  title: "FAQ - Network Equipment Shipping, Warranty, Pricing",
   description:
     "Frequently asked questions about JSA Solution: company profile, products, pricing, worldwide shipping (DHL, FedEx, UPS, Air Cargo, sea freight to Africa, Asia, Middle East), warranty, and technical support. 17 years export experience.",
   alternates: { canonical: "/faq" },

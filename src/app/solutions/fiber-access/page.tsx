@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SolutionPage } from "@/components/SolutionPage";
 
 export const metadata: Metadata = {
-  title: "Fiber Access Solution - GPON, XGS-PON, FTTH & ISP OLT Deployment | JSA Solution",
+  title: "Fiber Access Solution - GPON, XGS-PON, FTTH & ISP OLT Deployment",
   description:
     "Fiber access solutions for ISPs, hotels, campuses and housing estates: GPON, EPON and XGS-PON OLT and ONU platforms, structured fiber plant and ODN design. Authorized supply from Huawei, ZTE, H3C and Ruijie.",
   keywords: [
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/solutions/fiber-access" },
   openGraph: {
-    title: "Fiber Access Solution - GPON, XGS-PON & FTTH | JSA Solution",
+    title: "Fiber Access Solution - GPON, XGS-PON & FTTH",
     description:
       "Complete GPON, EPON and XGS-PON fiber access solutions with ODN design, OLT/ONU supply and deployment support for ISPs, enterprises and hospitality.",
     url: "https://jsasolution.com/solutions/fiber-access",

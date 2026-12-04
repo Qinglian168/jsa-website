@@ -2,7 +2,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Video Surveillance - IP Cameras, NVR, VMS | Hikvision, Dahua | JSA Solution",
+  title: "Video Surveillance - IP Cameras, NVR, VMS | Hikvision, Dahua",
   description: "IP cameras, NVR, video management systems from Hikvision, Dahua, Uniview. Complete video surveillance solutions for enterprise, campus, and smart city.",
   alternates: { canonical: "/products/networking/video-surveillance" },
 };

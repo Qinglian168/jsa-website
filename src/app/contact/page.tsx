@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ContactClient from "./ContactClient";
 
 export const metadata: Metadata = {
-  title: "Contact Us - Request a Quote | JSA Solution",
+  title: "Contact Us - Request a Quote",
   description:
     "Contact JSA Solution for network equipment inquiries, quotes, and technical support. Email info@jsasolution.com or call +86-18929367032. We respond within 24 hours. Shenzhen, China.",
   alternates: { canonical: "/contact" },
