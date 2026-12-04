@@ -2,6 +2,14 @@ import type { NewsItem, SiteSettings, ProductCategory } from "./types";
 
 export const INITIAL_NEWS: NewsItem[] = [
   {
+    id: "16",
+    date: "December 4, 2026",
+    title: "Memory Repricing, Agentic Access Switches and the 1.6T Ramp: December 4, 2026 ICT Infrastructure Briefing",
+    excerpt: "Gartner puts enterprise network equipment pricing above 20% for 2026 with a further 3-5% entering 2027 and memory heading to 25% of network hardware cost by end-2027, while TrendForce forecasts conventional DRAM contract prices up 10-15% in Q4 2026 and 3-8% in Q1 2027 before flattening in the second half of 2027 and declining from Q1 2028. HPE launches the Networking CX7300 access switch on the new Vision ASIC VSN400 running purpose-built small language models locally, alongside a 0% five-year HPEFS financing offer on CX and EX switches in 33 countries through October 31, 2027. Dell'Oro records 1.6T Ethernet switch ports passing one million in their first volume quarter with AI back-end Ethernet revenue more than doubling and Celestica and NVIDIA tied first, Marvell raises its next fiscal year target above $22 billion on 1.6T mass production, and Nigerian and Malaysian demand arrives with a January 1, 2027 data localisation deadline and tighter AI chip export controls - with procurement guidance for Europe, the USA, Germany, the UK, Malaysia, Indonesia, Nigeria, Kenya and South Africa.",
+    slug: "memory-repricing-agentic-access-1-6t-ramp-december-2026",
+    published: true,
+  },
+  {
     id: "15",
     date: "November 27, 2026",
     title: "Lean Leaves, In-Package Optics and a Live Compliance Deadline: November 27, 2026 Enterprise ICT Briefing",
