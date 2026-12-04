@@ -13,6 +13,12 @@ interface FAQ {
   a: string;
 }
 
+interface HotModel {
+  model: string;
+  brand: string;
+  note: string;
+}
+
 interface CategoryPageProps {
   title: string;
   subtitle: string;
@@ -25,9 +31,10 @@ interface CategoryPageProps {
   faqs: FAQ[];
   schemaDescription: string;
   canonicalPath?: string;
+  hotModels?: HotModel[];
 }
 
-export function CategoryPage({ title, subtitle, description, icon, color, bannerImage, brands, products, faqs, schemaDescription, canonicalPath }: CategoryPageProps) {
+export function CategoryPage({ title, subtitle, description, icon, color, bannerImage, brands, products, faqs, schemaDescription, canonicalPath, hotModels }: CategoryPageProps) {
   const pageUrl = canonicalPath
     ? `https://jsasolution.com${canonicalPath}`
     : `https://jsasolution.com/products/${subtitle.toLowerCase().replace(/\s+/g, "-")}`;
@@ -45,12 +52,22 @@ export function CategoryPage({ title, subtitle, description, icon, color, banner
             url: pageUrl,
             mainEntity: {
               "@type": "ItemList",
-              itemListElement: products.map((p, i) => ({
-                "@type": "ListItem",
-                position: i + 1,
-                name: p.name,
-                description: p.desc,
-              })),
+              itemListElement: [
+                ...products.map((p, i) => ({
+                  "@type": "ListItem",
+                  position: i + 1,
+                  name: p.name,
+                  description: p.desc,
+                })),
+                ...(hotModels
+                  ? hotModels.map((m, i) => ({
+                      "@type": "ListItem",
+                      position: products.length + i + 1,
+                      name: m.model,
+                      description: m.note,
+                    }))
+                  : []),
+              ],
             },
           }),
         }}
@@ -124,6 +141,36 @@ export function CategoryPage({ title, subtitle, description, icon, color, banner
           </div>
         </div>
       </section>
+
+      {/* Hot Models — targets model-number long-tail search queries */}
+      {hotModels && hotModels.length > 0 && (
+        <section className="py-16 lg:py-20 bg-light">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-2xl lg:text-3xl font-extrabold text-dark mb-3 text-center">
+              Popular {subtitle} Models — Get Price & Availability
+            </h2>
+            <p className="text-gray text-center max-w-2xl mx-auto mb-10">
+              In-stock part numbers our customers order most. Every model ships brand new with full manufacturer warranty — request a quote for current pricing.
+            </p>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {hotModels.map((m) => (
+                <div key={m.model} className="bg-white border border-border rounded-xl p-5 hover:border-primary/40 hover:shadow-md transition-all">
+                  <div className="flex items-center justify-between gap-2 mb-2">
+                    <span className="text-xs font-bold text-primary uppercase tracking-wide">{m.brand}</span>
+                    <span className="text-[10px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 py-0.5 rounded-full">IN STOCK</span>
+                  </div>
+                  <h3 className="font-bold text-dark text-sm mb-1 break-words">{m.model}</h3>
+                  <p className="text-xs text-gray mb-3">{m.note}</p>
+                  <Link href="/contact" className="inline-flex items-center text-xs font-semibold text-primary hover:underline">
+                    Request Price
+                    <svg className="w-3.5 h-3.5 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                  </Link>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Brands */}
       <section className="py-16 lg:py-20 bg-light">

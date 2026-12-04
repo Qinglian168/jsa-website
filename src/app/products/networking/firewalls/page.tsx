@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Network Firewalls - Fortinet, Hillstone, Sangfor, Cisco",
-  description: "Next-generation firewalls, UTM, IPS from Fortinet, Hillstone, Sangfor, Cisco, Huawei. Enterprise network security solutions with SD-WAN and zero-trust.",
+  description: "Buy next-generation firewalls, UTM & IPS at distributor price from Fortinet, Cisco, Hillstone, Sangfor, Huawei. FortiGate 60F-600F, Firepower 1120/1150, USG6530E price & availability with SD-WAN and zero-trust security.",
   alternates: { canonical: "/products/networking/firewalls" },
 };
 
@@ -55,6 +55,21 @@ export default function FirewallsPage() {
           features: ["Junos OS", "AppSecure", "Content security", "High throughput"],
         },
       ]}
+      hotModels={[
+        { model: "FortiGate 60F", brand: "Fortinet", note: "Entry-level NGFW, 10x GE, ideal for SMB branches" },
+        { model: "FortiGate 100F", brand: "Fortinet", note: "18x GE NGFW, 20Gbps threat protection for mid-size offices" },
+        { model: "FortiGate 200F", brand: "Fortinet", note: "SD-WAN ready NGFW with 28x GE ports" },
+        { model: "FortiGate 400F", brand: "Fortinet", note: "Campus/branch NGFW, 16x GE + 8x 10GE SFP+" },
+        { model: "FortiGate 600F", brand: "Fortinet", note: "Mid-range NGFW, 26Gbps threat protection" },
+        { model: "Cisco FPR1120-ASA-K9", brand: "Cisco", note: "Firepower 1120 NGFW, 4.5Gbps threat throughput" },
+        { model: "Cisco FPR1150-ASA-K9", brand: "Cisco", note: "Firepower 1150, 7.5Gbps threat protection, 8x GE" },
+        { model: "Cisco FPR2110-ASA-K9", brand: "Cisco", note: "Firepower 2100 series, 1RU rack NGFW appliance" },
+        { model: "Huawei USG6530E", brand: "Huawei", note: "Next-gen firewall with 8x GE + 4x 10GE SFP+" },
+        { model: "Hillstone A-3200", brand: "Hillstone", note: "AI-driven NGFW for campus and data center edges" },
+        { model: "Sangfor AF-1000-B1700", brand: "Sangfor", note: "Next-generation application firewall with WAF built-in" },
+        { model: "Juniper SRX345", brand: "Juniper", note: "Services gateway for branch, chassis cluster support" },
+      ]}
+
       faqs={[
         { q: "What is the difference between NGFW and traditional firewall?", a: "Traditional firewalls filter by IP/port only. NGFW adds application awareness, intrusion prevention (IPS), user identity integration, and often includes WAF, VPN, and SD-WAN in one device." },
         { q: "Do your firewalls support SD-WAN?", a: "Yes, Fortinet FortiGate, Cisco Catalyst 8300, and Huawei NetEngine AR all have built-in SD-WAN capabilities, eliminating the need for separate SD-WAN appliances." },
