@@ -2,6 +2,14 @@ import type { NewsItem, SiteSettings, ProductCategory } from "./types";
 
 export const INITIAL_NEWS: NewsItem[] = [
   {
+    id: "17",
+    date: "December 17, 2026",
+    title: "The $100 Billion Campus Refresh: Post-Quantum Mandates, Wi-Fi 7 and the New ICT Procurement Clock — December 17, 2026 Briefing",
+    excerpt: "Cisco sizes the campus refresh above $100 billion with campus switching alone above $40 billion, 25 product families at end of support and fewer than 10% of switch orders yet next-generation, while Wi-Fi 7 is half or more of access point orders. The NSA urges accelerated CNSA 2.0 post-quantum migration with firmware signing and root of trust requiring new silicon, Fortinet publishes a December 9 patch wave led by a CVSS 7.5 FortiOS flaw found with a frontier AI model, Cisco flags a broad December 16 advisory batch, Grandstream ships GRP Pro carrier-grade IP phones with secure boot and Wi-Fi 6, and live tenders in Kenya, Nigeria, Germany and Indonesia meet a tighter FCC supply-chain gate - with procurement guidance for Europe, the USA, Germany, the UK, Malaysia, Indonesia, Nigeria, Kenya and South Africa.",
+    slug: "campus-refresh-pqc-patch-wave-ict-procurement-december-2026",
+    published: true,
+  },
+  {
     id: "16",
     date: "December 4, 2026",
     title: "Memory Repricing, Agentic Access Switches and the 1.6T Ramp: December 4, 2026 ICT Infrastructure Briefing",
