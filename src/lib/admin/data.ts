@@ -2,6 +2,14 @@ import type { NewsItem, SiteSettings, ProductCategory } from "./types";
 
 export const INITIAL_NEWS: NewsItem[] = [
   {
+    id: "18",
+    date: "December 18, 2026",
+    title: "GPU Ownership, a Live FortiWeb Exploit and the 800GE Fabric Rush — December 18, 2026 ICT Supply Briefing",
+    excerpt: "NVIDIA tells a closed-door US committee it will supply Vera Rubin to regional cloud providers only as complete systems it keeps owning, with Fleet Intelligence GPU verification, end-user disclosure and Commerce Department licences. Fortinet's CVSS 9.8 FortiWeb flaw CVE-2026-142383 is confirmed exploited within two hours of a honeypot going live and enters CISA's KEV catalog with a December 19 federal deadline, where upgrading alone does not remove rogue admin accounts. Huawei pushes AI fabric to the CloudEngine XH9330-128EO with 128 x 800GE ports and near-package optics at GITEX 2026, while a fresh tender wave across Uganda, Kenya, South Africa, Tunisia, Rwanda and Zimbabwe pairs core switching with wireless APs and firewalls - with procurement guidance for Europe, the USA, Germany, the UK, Malaysia, Indonesia, Nigeria, Kenya and South Africa.",
+    slug: "gpu-ownership-fortiweb-kev-800ge-ai-fabric-ict-december-2026",
+    published: true,
+  },
+  {
     id: "17",
     date: "December 17, 2026",
     title: "The $100 Billion Campus Refresh: Post-Quantum Mandates, Wi-Fi 7 and the New ICT Procurement Clock — December 17, 2026 Briefing",
