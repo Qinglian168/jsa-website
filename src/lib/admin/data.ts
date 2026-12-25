@@ -2,6 +2,14 @@ import type { NewsItem, SiteSettings, ProductCategory } from "./types";
 
 export const INITIAL_NEWS: NewsItem[] = [
   {
+    id: "19",
+    date: "December 25, 2026",
+    title: "CVSS 10.0 Firewall VPN RCE, FortiAgent and Year-End ICT Tenders — December 25, 2026 Supply Briefing",
+    excerpt: "Cisco discloses CVE-2026-131524, a CVSS 10.0 unauthenticated root RCE in Secure Firewall ASA/FTD VPN web server under active exploitation since November and added to CISA KEV on December 16, alongside a four-CVE SSL VPN batch its September hardening release does not fix and an actively exploited Secure Email Gateway code injection. Fortinet makes FortiAgent generally available across FortiGate, FortiSwitch, FortiExtender, FortiAP and FortiAnalyzer on FortiOS 7.4+ while its management plane carries a CVSS 9.8 FortiManager/FortiAnalyzer clusterd flaw (FG-IR-26-295). Ubiquiti launches license-free UniFi Remote with a PoE BIOS-level KVM, MikroTik updates RouterOS 7.24.8 long-term, and year-end tenders in Kenya, Poland and Portugal keep firewall, switch and wireless WiFi AP demand moving - with procurement guidance for Europe, the USA, Germany, the UK, Malaysia, Indonesia, Nigeria, Kenya and South Africa.",
+    slug: "cisco-vpn-rce-fortiagent-ict-tenders-december-2026",
+    published: true,
+  },
+  {
     id: "18",
     date: "December 18, 2026",
     title: "GPU Ownership, a Live FortiWeb Exploit and the 800GE Fabric Rush — December 18, 2026 ICT Supply Briefing",
