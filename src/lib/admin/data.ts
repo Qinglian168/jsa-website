@@ -2,6 +2,14 @@ import type { NewsItem, SiteSettings, ProductCategory } from "./types";
 
 export const INITIAL_NEWS: NewsItem[] = [
   {
+    id: "20",
+    date: "December 30, 2026",
+    title: "2026 in Review, 2027 Outlook: Memory Inflation, AI Fabrics and Wi-Fi 7 Reset Network Infrastructure Prices",
+    excerpt: "Ethernet switch revenue reached $22.3B in 3Q26, up 51.4% year over year, but campus port shipments fell 5% in 2Q26 while ASP rose 19% - revenue growth came from price and mix as much as units. The 2027 outlook: Gartner sees IT spending at $7.35T with memory inflation running through 2027 and network hardware priced 3-5% higher, TrendForce sizes AI networking at $279.8B with switches at $105B, Wi-Fi 7 revenue up more than 40% past 60% of enterprise WLAN, and 1.6T optics at 56% of pluggable revenue against EML supply tight into mid-2027. Includes a 2027 procurement playbook and vendor watch list for Cisco, Arista, NVIDIA, HPE, Huawei, Ubiquiti and Fortinet.",
+    slug: "network-infrastructure-2026-review-2027-outlook",
+    published: true,
+  },
+  {
     id: "19",
     date: "December 25, 2026",
     title: "CVSS 10.0 Firewall VPN RCE, FortiAgent and Year-End ICT Tenders — December 25, 2026 Supply Briefing",
