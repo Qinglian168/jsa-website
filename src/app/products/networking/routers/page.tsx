@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Enterprise Routers - Cisco, Huawei, H3C, Juniper",
-  description: "Buy enterprise & ISP routers at distributor price: branch, edge, SD-WAN and core routers from Cisco, Huawei, H3C, Juniper. ISR 4000, Catalyst 8300, NetEngine 8000, MX204 price & availability — in stock, worldwide delivery.",
+  description: "Buy enterprise & ISP routers at distributor price: branch, edge, SD-WAN and core routers from Cisco, Huawei, H3C, Juniper.",
   alternates: { canonical: "/products/networking/routers" },
 };
 

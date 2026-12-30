@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title:
     "All-Optical Wi-Fi 7 Campus Network 2026: Ruijie, H3C, Huawei & ZTE 10G F5G-A Deployments Reshape the $12.2B Global Campus Network Market",
   description:
-    "The global campus network market reaches $12.21B in 2026 (CAGR 10.5%). Ruijie rolls out all-optical + Wi-Fi 7 at Northeastern University Qinhuangdao (14,000 students, 60,000 devices, 12Gbps APs). Huawei's F5G-A, H3C's PON campus, and ZTE's 50G-PON deployments reshape higher-education networking. AI-driven ops, EDN 2.0, color optical, FTTR-B, and Panjin-class 4096-QAM Wi-Fi 7 APs explained.",
+    "The campus network market hits $12.21B in 2026 (CAGR 10.5%). Ruijie builds all-optical Wi-Fi 7 at Northeastern University for 14,000 users; H3C, Huawei compared.",
   keywords: [
     "all-optical campus network 2026",
     "Ruijie Wi-Fi 7 campus deployment",

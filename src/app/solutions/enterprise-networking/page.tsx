@@ -4,7 +4,7 @@ import { SolutionPage } from "@/components/SolutionPage";
 export const metadata: Metadata = {
   title: "Enterprise Networking Solution - Office & Campus Network Design",
   description:
-    "End-to-end enterprise networking solutions: core switching, SD-WAN, network security, and monitoring. Designed and delivered by JSA Solution with 17 years of experience.",
+    "End-to-end enterprise networking solutions: core switching, SD-WAN, network security, and monitoring.",
   alternates: { canonical: "/solutions/enterprise-networking" },
 };
 

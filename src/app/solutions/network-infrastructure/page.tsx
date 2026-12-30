@@ -4,7 +4,7 @@ import { SolutionPage } from "@/components/SolutionPage";
 export const metadata: Metadata = {
   title: "Network Infrastructure Solution - Structured Cabling, Racks, Power & Cooling",
   description:
-    "Physical network infrastructure: Cat6A/OM4 structured cabling, rack and cabinet design, PDU and UPS sizing, PoE budget planning and labeled cable management. Delivered with certification and documentation.",
+    "Physical network infrastructure: Cat6A/OM4 structured cabling, rack and cabinet design, PDU and UPS sizing, PoE budget planning and labeled cable management.",
   keywords: [
     "structured cabling design",
     "Cat6A installation",

@@ -4,7 +4,7 @@ import { RedirectStub } from "@/components/RedirectStub";
 export const metadata: Metadata = {
   title: "Network Switches - Cisco, Huawei, H3C Managed Switch Distributor",
   description:
-    "Shop enterprise network switches from Cisco, Huawei, H3C, Ruijie, Juniper. Layer 2/3 managed switches, PoE switches, 10G switches, and data center switches. Authorized distributor in Shenzhen.",
+    "Shop enterprise network switches from Cisco, Huawei, H3C, Ruijie, Juniper. Layer 2/3 managed switches, PoE switches, 10G switches, and data center switches.",
   alternates: { canonical: "/products/networking/switches" },
 };
 

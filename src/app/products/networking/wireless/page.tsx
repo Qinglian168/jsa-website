@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Wireless APs & Controllers - Aruba, Ruckus, Huawei, H3C",
-  description: "Buy WiFi 6 & WiFi 7 enterprise access points, wireless controllers and outdoor APs from Aruba, Ruckus, Huawei, Cisco, H3C, Ubiquiti. AP-515, AP-635, AirEngine, C9130 price & availability for high-density wireless coverage.",
+  description: "Buy WiFi 6 & WiFi 7 enterprise access points, wireless controllers and outdoor APs from Aruba, Ruckus, Huawei, Cisco, H3C, Ubiquiti.",
   alternates: { canonical: "/products/networking/wireless" },
 };
 

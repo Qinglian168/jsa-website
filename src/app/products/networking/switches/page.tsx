@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Network Switches - Cisco, Huawei, H3C, Ruijie",
-  description: "Buy enterprise network switches at distributor price: Layer 2/3 managed, PoE, 10G/25G/100G data center switches from Cisco, Huawei, H3C, Ruijie, Aruba. Check Catalyst 9300, CloudEngine S5731 price & availability — in stock, global shipping.",
+  description: "Buy enterprise network switches at distributor price: Layer 2/3 managed, PoE, 10G/25G/100G data center switches from Cisco, Huawei, H3C, Ruijie, Aruba.",
   alternates: { canonical: "/products/networking/switches" },
 };
 

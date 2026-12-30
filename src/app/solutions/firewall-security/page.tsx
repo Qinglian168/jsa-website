@@ -4,7 +4,7 @@ import { SolutionPage } from "@/components/SolutionPage";
 export const metadata: Metadata = {
   title: "Firewall & Network Security Solution - NGFW, VPN, Zero Trust",
   description:
-    "Enterprise firewall and network security solutions: next-generation firewalls, IPS/IDS, zero-trust network access, SSL inspection and 24/7 monitoring. Authorized supply of Fortinet, Palo Alto, Huawei, Sangfor and Hillstone. Free security assessment.",
+    "Enterprise firewall and network security solutions: next-generation firewalls, IPS/IDS, zero-trust network access, SSL inspection and 24/7 monitoring.",
   keywords: [
     "next-generation firewall",
     "NGFW deployment",

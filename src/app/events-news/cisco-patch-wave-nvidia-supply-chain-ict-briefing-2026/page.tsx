@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title:
     "Cisco Critical UC Patch Wave, NVIDIA Capacity Expansion & SMB Wi-Fi 7: October 30, 2026 ICT Procurement Briefing for Distributors",
   description:
-    "Cisco's 9.8-rated Expressway and Unified CM fixes, NVIDIA's supply chain capacity push for Vera Rubin, and Grandstream's Wi-Fi 7 router - what ICT suppliers, distributors and integrators across Europe, the USA, Africa and Asia should action this week.",
+    "Cisco's 9.8-rated Expressway and Unified CM fixes, NVIDIA's supply chain capacity push for Vera Rubin, and Grandstream's Wi-Fi 7 router.",
   keywords: [
     "Cisco October 2026 security advisory",
     "Cisco Expressway RCE CVE-2026-76466",

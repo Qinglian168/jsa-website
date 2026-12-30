@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "AI-Native Enterprise Infrastructure 2026: Cisco-NVIDIA AI Factory, Huawei Xinghe Campus, and Smart Collaboration Revolution",
   description:
-    "From Cisco's 102.4 Tbps Secure AI Factory with NVIDIA Vera Rubin to Huawei's 4th consecutive Gartner Leader recognition and Yealink's AI-powered MeetingBar A50 — discover the 2026 infrastructure innovations reshaping enterprise networking, security, and collaboration. JSA Solution covers what enterprises need to know.",
+    "From Cisco's 102.4 Tbps Secure AI Factory with NVIDIA Vera Rubin to Huawei's 4th consecutive Gartner Leader recognition and Yealink's AI-powered MeetingBar.",
   keywords: [
     "Cisco Secure AI Factory NVIDIA",
     "NVIDIA Vera Rubin platform",

@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Industry Solutions - Enterprise Networking, Security, Data Center, AI",
   description:
-    "JSA Solution delivers complete IT infrastructure solutions: enterprise networking, firewall & security, fiber access, data center networking, AI computing & cloud, campus wireless, and smart meeting room solutions. 17 years of experience serving 80+ countries.",
+    "JSA Solution delivers complete IT infrastructure solutions: enterprise networking, firewall & security, fiber access, data center networking.",
   alternates: { canonical: "/solutions" },
   openGraph: {
     title: "Industry Solutions - Enterprise Networking, Security, Data Center, AI",

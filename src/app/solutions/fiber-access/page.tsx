@@ -4,7 +4,7 @@ import { SolutionPage } from "@/components/SolutionPage";
 export const metadata: Metadata = {
   title: "Fiber Access Solution - GPON, XGS-PON, FTTH & ISP OLT Deployment",
   description:
-    "Fiber access solutions for ISPs, hotels, campuses and housing estates: GPON, EPON and XGS-PON OLT and ONU platforms, structured fiber plant and ODN design. Authorized supply from Huawei, ZTE, H3C and Ruijie.",
+    "Fiber access solutions for ISPs, hotels, campuses and housing estates: GPON, EPON and XGS-PON OLT and ONU platforms, structured fiber plant and ODN design.",
   keywords: [
     "GPON OLT ONU",
     "XGS-PON deployment",

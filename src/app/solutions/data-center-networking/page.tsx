@@ -4,7 +4,7 @@ import { SolutionPage } from "@/components/SolutionPage";
 export const metadata: Metadata = {
   title: "Data Center Networking Solution - Spine-Leaf, VXLAN, 400G & AI Fabric",
   description:
-    "Data center network design and delivery: spine-leaf architecture, VXLAN/EVPN overlays, 25G/100G/400G switching and lossless RoCE fabrics for GPU clusters. Authorized supply from Cisco, NVIDIA, Huawei, H3C and Arista.",
+    "Data center network design and delivery: spine-leaf architecture, VXLAN/EVPN overlays, 25G/100G/400G switching and lossless RoCE fabrics for GPU clusters.",
   keywords: [
     "spine leaf architecture",
     "VXLAN EVPN fabric",

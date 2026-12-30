@@ -4,7 +4,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 export const metadata: Metadata = {
   title: "Network Testers & Tools - OTDR, Power Meters, Cable Testers, Fusion Splicers",
   description:
-    "Professional network testing and installation tools: OTDR, optical power meters, cable certifiers, fusion splicers from Fluke, EXFO, Viavi, Fujikura. Authorized distributor.",
+    "Professional network testing and installation tools: OTDR, optical power meters, cable certifiers, fusion splicers from Fluke, EXFO, Viavi, Fujikura.",
   alternates: { canonical: "/products/testers-tools" },
 };
 

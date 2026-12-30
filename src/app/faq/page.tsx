@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "FAQ - Network Equipment Shipping, Warranty, Pricing",
   description:
-    "Frequently asked questions about JSA Solution: company profile, products, pricing, worldwide shipping (DHL, FedEx, UPS, Air Cargo, sea freight to Africa, Asia, Middle East), warranty, and technical support. 17 years export experience.",
+    "Frequently asked questions about JSA Solution: company profile, products, pricing, worldwide shipping (DHL, FedEx, UPS, air and sea freight) and warranty.",
   alternates: { canonical: "/faq" },
   openGraph: {
     title: "FAQ - Network Equipment Shipping, Warranty, Pricing",

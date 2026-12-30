@@ -4,7 +4,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 export const metadata: Metadata = {
   title: "AI Workstations & GPU Servers - NVIDIA RTX, Dell, HPE, Supermicro",
   description:
-    "High-performance AI workstations and GPU servers with NVIDIA RTX/Ada GPUs. From development workstations to data center training clusters. Dell, HPE, Supermicro, Lenovo.",
+    "High-performance AI workstations and GPU servers with NVIDIA RTX/Ada GPUs. From development workstations to data center training clusters.",
   alternates: { canonical: "/products/ai-workstation" },
 };
 

@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "AI-Ready Enterprise Networking in 2026: Cisco, Fortinet, and Huawei Lead the Infrastructure Revolution",
   description:
-    "Explore the major 2026 enterprise networking trends reshaping AI infrastructure — from Cisco's Silicon One G300 and Fortinet's AI-native FortiGate G Series to Huawei's Wi-Fi 7 breakthroughs. Learn how JSA Solution helps enterprises build future-proof networks.",
+    "Explore the major 2026 enterprise networking trends reshaping AI infrastructure — from Cisco's Silicon One G300 and Fortinet's AI-native FortiGate G Series.",
   keywords: [
     "AI-ready enterprise networking 2026",
     "Cisco Silicon One G300",

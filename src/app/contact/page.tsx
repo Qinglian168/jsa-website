@@ -4,7 +4,7 @@ import ContactClient from "./ContactClient";
 export const metadata: Metadata = {
   title: "Contact Us - Request a Quote",
   description:
-    "Contact JSA Solution for network equipment inquiries, quotes, and technical support. Email info@jsasolution.com or call +86-18929367032. We respond within 24 hours. Shenzhen, China.",
+    "Contact JSA Solution for network equipment inquiries, quotes, and technical support. Email info@jsasolution.com or call +86-18929367032.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact JSA Solution - Network Equipment Distributor",

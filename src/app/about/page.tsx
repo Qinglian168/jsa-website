@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About JSA Solution - 17 Years Network Equipment Distribution Experience",
   description:
-    "Founded in 2010 in Shenzhen, JSA Solution (Shenzhen Jiesian Technology Co., Ltd.) is a leading network communication equipment distributor with import/export license. 50+ authorized brand partnerships, 2000+ global clients, 17 years of export experience serving 80+ countries.",
+    "Founded in 2010 in Shenzhen, JSA Solution (Shenzhen Jiesian Technology Co., Ltd.) is a leading network communication equipment distributor.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About JSA Solution - 17 Years Network Equipment Distribution",

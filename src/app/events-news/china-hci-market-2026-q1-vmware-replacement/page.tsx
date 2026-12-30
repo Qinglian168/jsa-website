@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "China HCI Market Q1 2026: 3.4B RMB as VMware Replacement and Software-Defined Innovation Reshape Enterprise Infrastructure",
   description:
-    "IDC Q1 2026 report reveals China's hyper-converged infrastructure market hit 3.4 billion RMB, with Sangfor, Huawei, H3C, Inspur, and Lenovo leading. VMware replacement and hardware cost optimization drive software-defined adoption. JSA Solution guides enterprises through HCI transition and VMware migration.",
+    "IDC Q1 2026 report reveals China's hyper-converged infrastructure market hit 3.4 billion RMB, with Sangfor, Huawei, H3C, Inspur, and Lenovo leading.",
   keywords: [
     "China HCI market 2026",
     "hyper-converged infrastructure China",

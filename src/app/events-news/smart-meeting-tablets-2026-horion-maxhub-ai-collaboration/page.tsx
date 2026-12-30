@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Smart Meeting Tablets 2026: Horion and MAXHUB Redefine AI-Powered Collaboration as Global IFPD Market Reaches $7.4 Billion",
   description:
-    "Global interactive flat panel display market hits $7.44B in 2026 with 9.07% CAGR. Horion M6A Pro V2 brings 72MP four-camera AI with EDLA certification; MAXHUB V7 flagship features QD-Mini LED and Lingxiao AI model. AI meeting assistants, spatial audio, and meeting equity reshape hybrid work. JSA Solution supplies Horion and MAXHUB smart meeting tablets.",
+    "Global interactive flat panel display market hits $7.44B in 2026 with 9.07% CAGR. Horion M6A Pro V2 brings 72MP four-camera AI with EDLA certification.",
   keywords: [
     "smart meeting tablet 2026",
     "Horion interactive flat panel",

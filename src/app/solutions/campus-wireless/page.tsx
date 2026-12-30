@@ -4,7 +4,7 @@ import { SolutionPage } from "@/components/SolutionPage";
 export const metadata: Metadata = {
   title: "Campus Wireless Coverage Solution - WiFi 6/7 High-Density Deployment",
   description:
-    "Professional campus WiFi solutions for schools, hospitals, industrial parks, and public venues. WiFi 6/7 deployment with site survey, high-density design, and cloud management.",
+    "Professional campus WiFi solutions for schools, hospitals, industrial parks, and public venues. WiFi 6/7 deployment with site survey, high-density design.",
   alternates: { canonical: "/solutions/campus-wireless" },
 };
 

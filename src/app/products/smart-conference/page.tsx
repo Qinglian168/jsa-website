@@ -4,7 +4,7 @@ import { CategoryPage } from "@/components/CategoryPage";
 export const metadata: Metadata = {
   title: "Smart Conference Devices - Video Conferencing, Interactive Whiteboards, IP Phones",
   description:
-    "Smart conference room solutions: video conferencing systems, interactive whiteboards, IP phones from Yealink, Poly, MAXHUB, Cisco. Authorized distributor in Shenzhen, China.",
+    "Smart conference room solutions: video conferencing systems, interactive whiteboards, IP phones from Yealink, Poly, MAXHUB, Cisco.",
   alternates: { canonical: "/products/smart-conference" },
 };
 

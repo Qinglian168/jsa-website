@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Wi-Fi 7 Enterprise Deployment 2026: Grandstream GWN Series Delivers 21Gbps Wireless as Market Hits $2.7B",
   description:
-    "Wi-Fi 7 captures 44.5% of enterprise WLAN revenue in Q1 2026. Grandstream's GWN7674, GWN7672L, and GWN7670E deliver tri-band Wi-Fi 7 with MLO, 4096-QAM, and 320MHz channels. JSA Solution supplies Grandstream WiFi 7 access points for enterprise, education, and hospitality deployments.",
+    "Wi-Fi 7 captures 44.5% of enterprise WLAN revenue in Q1 2026. Grandstream's GWN7674, GWN7672L, and GWN7670E deliver tri-band Wi-Fi 7 with MLO, 4096-QAM.",
   keywords: [
     "Wi-Fi 7 enterprise deployment",
     "Grandstream WiFi 7 access point",

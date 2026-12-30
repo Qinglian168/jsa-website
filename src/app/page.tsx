@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "JSA Solution - Network Equipment Distributor & Smart Office Solutions | 17 Years Export Experience",
   description:
-    "JSA Solution is a leading network communication equipment distributor in China since 2010. Authorized partner of Cisco, Huawei, H3C, Juniper, Fortinet, and 50+ global brands. Supplying enterprise networking, AI computing servers, unified communications, and smart conference solutions to 80+ countries. 10000+ products, fast global shipping.",
+    "JSA Solution is a network equipment distributor in China since 2010, supplying Cisco, Huawei, H3C, Juniper and 50+ brands to 80+ countries.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "JSA Solution - Network Equipment Distributor & Smart Office Solutions",

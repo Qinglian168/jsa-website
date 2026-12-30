@@ -4,7 +4,7 @@ import { SolutionPage } from "@/components/SolutionPage";
 export const metadata: Metadata = {
   title: "Smart Meeting Room Solution - Video Conferencing & AV Integration",
   description:
-    "Complete smart meeting room solutions: video conferencing endpoints, interactive displays, wireless presentation, and unified communications. Teams/Zoom certified equipment.",
+    "Complete smart meeting room solutions: video conferencing endpoints, interactive displays, wireless presentation, and unified communications.",
   alternates: { canonical: "/solutions/smart-meeting" },
 };
 

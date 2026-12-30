@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title:
     "AI Factory Networking & Enterprise ICT Supply: Cisco OCP 2026, NVIDIA DSX POD, Fortinet Patch Wave & Industrial Wi-Fi",
   description:
-    "Cisco's OCP 2026 Silicon One G302, NVIDIA's 14-day DSX POD, Fortinet's October patch wave and Ubiquiti industrial Wi-Fi - what global ICT buyers must plan for.",
+    "Cisco's OCP 2026 Silicon One G302, NVIDIA's 14-day DSX POD, Fortinet's October patch wave and Ubiquiti industrial Wi-Fi: what ICT buyers must plan for.",
   keywords: [
     "AI factory networking 2026",
     "Cisco Silicon One G302",

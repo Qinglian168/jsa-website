@@ -4,7 +4,7 @@ import { SolutionPage } from "@/components/SolutionPage";
 export const metadata: Metadata = {
   title: "AI Computing Center Solution - GPU Cluster Design & Infrastructure",
   description:
-    "End-to-end AI computing center solutions: GPU cluster design, AI server procurement, liquid cooling, high-speed storage, and networking infrastructure. From workstation to data center.",
+    "End-to-end AI computing center solutions: GPU cluster design, AI server procurement, liquid cooling, high-speed storage, and networking infrastructure.",
   alternates: { canonical: "/solutions/ai-computing" },
 };
 

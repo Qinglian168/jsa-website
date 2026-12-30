@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Professional Audio & Video Solutions 2026: Jabra PanaCast 55 VBS, Evolve3, and AI Room Kits as Enterprise Video Conferencing Market Reaches $10.7 Billion",
   description:
-    "Enterprise video conferencing market hits $10.69B in 2026 with 12.1% CAGR. Jabra PanaCast 55 VBS with scalable Room Kits launches at ISE 2026; Evolve3 75/85 headsets debut; PanaCast 40/50 VBS deliver 180-degree 4K video bars with AI framing. Meeting equity, beamforming audio, and AI-driven room analytics reshape hybrid work. JSA Solution supplies Jabra professional AV solutions.",
+    "Enterprise video conferencing market hits $10.69B in 2026 with 12.1% CAGR. Jabra PanaCast 55 VBS with scalable Room Kits launches at ISE 2026.",
   keywords: [
     "professional audio video solutions 2026",
     "Jabra PanaCast 55 VBS",

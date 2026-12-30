@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Network Firewalls - Fortinet, Hillstone, Sangfor, Cisco",
-  description: "Buy next-generation firewalls, UTM & IPS at distributor price from Fortinet, Cisco, Hillstone, Sangfor, Huawei. FortiGate 60F-600F, Firepower 1120/1150, USG6530E price & availability with SD-WAN and zero-trust security.",
+  description: "Buy next-generation firewalls, UTM & IPS at distributor price from Fortinet, Cisco, Hillstone, Sangfor, Huawei.",
   alternates: { canonical: "/products/networking/firewalls" },
 };
 

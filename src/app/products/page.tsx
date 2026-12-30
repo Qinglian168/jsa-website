@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Network Equipment Products - Routers, Switches, Firewalls, Wireless, Servers",
   description:
-    "Browse JSA Solution's complete network equipment catalog: enterprise routers, switches, firewalls, wireless AP, AI computing servers, unified communications, smart conference, fiber optic, and optical transceivers. 10000+ products from 50+ global brands including Cisco, Huawei, H3C, Juniper, NVIDIA, Dell.",
+    "Browse JSA Solution's complete network equipment catalog: enterprise routers, switches, firewalls, wireless AP, AI computing servers, unified communications.",
   alternates: { canonical: "/products" },
   openGraph: {
     title: "Network Equipment Products Catalog - 10000+ Products",

@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "AI Server Market 2026: Dell PowerEdge XE9680 Leads as Global Revenue Hits $122.6B with NVIDIA Blackwell and Liquid Cooling Revolution",
   description:
-    "Global AI server market reaches $122.6B in Q1 2026, up 30.4% YoY. Dell claims #1 with 244.1% growth driven by PowerEdge XE9680. NVIDIA Blackwell GB200, mandatory liquid cooling, and sovereign AI reshape enterprise infrastructure. JSA Solution supplies AI servers, GPUs, and liquid-cooled racks.",
+    "Global AI server market reaches $122.6B in Q1 2026, up 30.4% YoY. Dell claims #1 with 244.1% growth driven by PowerEdge XE9680.",
   keywords: [
     "AI server market 2026",
     "Dell PowerEdge XE9680",

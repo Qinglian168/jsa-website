@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title:
     "Warehouse & Factory Wi-Fi Coverage 2026: Anti-Interference RF Design and High-Density AP Planning for AGV, AMR and Scanner Fleets",
   description:
-    "A practical 2026 guide to warehouse and factory Wi-Fi: how to kill co-channel and non-Wi-Fi interference, size high-density cells around steel racking, pick directional antennas and mounting heights, and stop AGV roaming packet loss. Huawei AirEngine 6776-26HD zero-roaming, Ruijie RG-APD4930, H3C WA7220CE, Cisco Wireless 9178, Aruba AP-735 and Ruckus BeamFlex compared, with a JSA Solution procurement checklist.",
+    "A practical 2026 guide to warehouse and factory Wi-Fi: how to kill co-channel and non-Wi-Fi interference, size high-density cells around steel racking.",
   keywords: [
     "warehouse Wi-Fi coverage 2026",
     "factory wireless network design",
