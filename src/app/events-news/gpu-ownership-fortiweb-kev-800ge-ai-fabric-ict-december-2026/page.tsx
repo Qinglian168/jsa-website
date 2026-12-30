@@ -454,7 +454,59 @@ export default function GpuOwnershipFortiwebKev800geAiFabricIctDecember2026() {
             </ul>
           </div>
 
-          {/* Back Link */}
+          
+          {/* Product & Model Coverage for Procurement */}
+          <div className="mb-14" id="product-coverage">
+            <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6">
+              Product &amp; Model Coverage for Procurement
+            </h2>
+            <p className="text-gray leading-relaxed mb-5">
+              GPU ownership rules, a FortiWeb KEV and 800GE fabric validation all converge on the same procurement question: can your supplier deliver a coherent, auditable stack? JSA Solution quotes accelerator servers, Ethernet fabrics, security appliances and the optical interconnect between them, with ownership and firmware checks documented before shipment.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-border bg-white mb-6">
+              <table className="w-full text-sm">
+                <thead className="bg-slate-50 text-dark">
+                  <tr>
+                    <th className="text-left p-4 font-semibold">Procurement Layer</th>
+                    <th className="text-left p-4 font-semibold">Representative Series &amp; Models JSA Can Quote</th>
+                    <th className="text-left p-4 font-semibold">Buying Intent &amp; Regional Search Terms</th>
+                  </tr>
+                </thead>
+                <tbody className="text-gray">
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">GPU Servers &amp; AI Compute</td>
+                    <td className="p-4">Dell PowerEdge XE9680, AI server, GPU server, NVIDIA GPU, AI computing chip, HBM, DDR5, ECC memory, NVMe, PCIe Gen5, PCIe Gen6, rack server, server rack, liquid cooling, direct-to-chip, immersion cooling, PSU, TDP, BTU</td>
+                    <td className="p-4">GPU server distributor Singapore, AI server supplier USA, liquid-cooled server vendor Malaysia, server supplier Indonesia</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">800GE Fabric &amp; NICs</td>
+                    <td className="p-4">data center switch, spine leaf, 400GbE, 800GbE, 800GE, 100GbE, 25GbE, lossless Ethernet, RoCE, RDMA, InfiniBand, Ethernet fabric, AI fabric, NIC, DPU, EVPN, VXLAN, Cisco Nexus 9500, H3C S6850 Data Center Switch, Juniper EX4650</td>
+                    <td className="p-4">800G switch distributor Germany, AI fabric supplier USA, data center networking vendor UK, network switch distributor Europe</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Optics &amp; Interconnect</td>
+                    <td className="p-4">1.6T optical transceiver, 800G optical module, OSFP, QSFP-DD, QSFP28, SFP+, DAC cable, AOC cable, fiber optic cable, single-mode fiber, multimode fiber, MPO, LC connector, EML laser, silicon photonics, co-packaged optics, LPO, OEM-compatible transceivers</td>
+                    <td className="p-4">optical transceiver supplier USA, 1.6T optics distributor Asia, compatible optical module vendor Europe, bulk fiber cable supplier</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Security &amp; Edge Enforcement</td>
+                    <td className="p-4">Fortinet FortiGate 600F Series, FortiWeb, next-generation firewall, WAF, IPS, SSL inspection, security advisory, CVE, KEV, zero trust, network segmentation, MACsec, firmware patch, syslog, NetFlow, Telemetry, Cisco Firepower 2100 Series, Juniper SRX Series</td>
+                    <td className="p-4">firewall supplier Europe, WAF appliance distributor UK, NGFW vendor Nigeria, security patch management supplier</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Campus &amp; Project Wrap</td>
+                    <td className="p-4">Cisco Catalyst 9300 Series, Huawei CloudEngine S5731-H Series, Aruba CX 6300 Series, Wi-Fi 7 access point, 802.3bt PoE++, wireless access point, IP phone, IPPBX, smart meeting panel, bill of materials, RFQ, lead time, stock availability, warranty, DHL, FedEx</td>
+                    <td className="p-4">ICT infrastructure supplier Africa, wireless AP distributor Kenya, wholesale network equipment, multi-vendor BOM quotation</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-gray leading-relaxed">
+              Before you sign an AI fabric or GPU ownership clause, send JSA Solution the rack power envelope, optics mix and compliance language. We return a consolidated quotation with allocation planning, documented firmware baselines, compatible transceivers, lead time and export-ready documentation.
+            </p>
+          </div>
+
+{/* Back Link */}
           <div className="text-center">
             <Link
               href="/events-news"

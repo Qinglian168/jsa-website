@@ -486,7 +486,59 @@ export default function MemoryRepricingAgenticAccess1T6RampDecember2026() {
             </ul>
           </div>
 
-          {/* Back Link */}
+          
+          {/* Product & Model Coverage for Procurement */}
+          <div className="mb-14" id="product-coverage">
+            <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6">
+              Product &amp; Model Coverage for Procurement
+            </h2>
+            <p className="text-gray leading-relaxed mb-5">
+              Memory repricing and the 1.6T optical ramp punish buyers who quote single components in isolation. JSA Solution supplies servers, switching, optics and storage as a single allocation plan, so DDR5 and HBM pressure, 800G-to-1.6T module availability and lead times are visible before the purchase order is issued.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-border bg-white mb-6">
+              <table className="w-full text-sm">
+                <thead className="bg-slate-50 text-dark">
+                  <tr>
+                    <th className="text-left p-4 font-semibold">Procurement Layer</th>
+                    <th className="text-left p-4 font-semibold">Representative Series &amp; Models JSA Can Quote</th>
+                    <th className="text-left p-4 font-semibold">Buying Intent &amp; Regional Search Terms</th>
+                  </tr>
+                </thead>
+                <tbody className="text-gray">
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Servers, Memory &amp; Storage</td>
+                    <td className="p-4">Dell PowerEdge XE9680, AI server, GPU server, rack server, storage array, DDR5, HBM, ECC memory, NVMe, SAS, RAID, PCIe Gen5, PCIe Gen6, PSU, TDP, BTU, liquid cooling, direct-to-chip, server rack</td>
+                    <td className="p-4">server supplier Indonesia, AI server distributor Singapore, GPU server vendor USA, memory upgrade quotation</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Switching &amp; AI Fabrics</td>
+                    <td className="p-4">data center switch, spine leaf, AI fabric, lossless Ethernet, RoCE, RDMA, InfiniBand, 25GbE, 100GbE, 400GbE, 800GbE, Cisco Nexus 9500, H3C S6850 Data Center Switch, Juniper EX4650, Cisco Catalyst 9300 Series, Huawei CloudEngine S5731-H Series, Aruba CX 6300 Series, EVPN, VXLAN</td>
+                    <td className="p-4">800G switch distributor Germany, data center switch supplier UK, network switch distributor Europe, AI fabric vendor Malaysia</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">1.6T &amp; High-Speed Optics</td>
+                    <td className="p-4">1.6T optical transceiver, 800G optical module, OSFP, QSFP-DD, QSFP28, SFP+, EML laser, silicon photonics, co-packaged optics, CPO, LPO, DAC cable, AOC cable, fiber optic cable, single-mode fiber, MPO, LC connector, compatible transceivers, OEM-compatible</td>
+                    <td className="p-4">1.6T optical transceiver supplier USA, optical module distributor Asia, compatible optics vendor Europe, bulk transceiver stock</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Wireless, Security &amp; Edge</td>
+                    <td className="p-4">Wi-Fi 7 access point, Wi-Fi 6E, 802.11be, wireless access point, 802.3bt PoE++, Multi-gigabit, access switch, Fortinet FortiGate 600F Series, next-generation firewall, Cisco Firepower 2100 Series, Juniper SRX Series, zero trust, MACsec, Telemetry</td>
+                    <td className="p-4">wireless WiFi AP supplier Kenya, firewall supplier Europe, PoE++ switch distributor UK, campus edge distributor</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Procurement &amp; Logistics</td>
+                    <td className="p-4">bill of materials, BOM, RFQ, request a quote, quotation, lead time, stock availability, spot stock, authorized distributor, volume pricing, wholesale network equipment, firmware patch, EOL, TCO, SLA, CE certification, FCC certification, RoHS, warranty, technical support, DHL, FedEx, customs clearance</td>
+                    <td className="p-4">ICT infrastructure supplier Africa, enterprise networking distributor Europe, project bidding support, global shipping</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-gray leading-relaxed">
+              Send your 2027 hardware forecast to JSA Solution with target quantities and delivery windows. We return allocation options across servers, switches, optics and cabling, flag DDR5 and EML constraints, and quote substitutions with full warranty and export documentation.
+            </p>
+          </div>
+
+{/* Back Link */}
           <div className="text-center">
             <Link
               href="/events-news"

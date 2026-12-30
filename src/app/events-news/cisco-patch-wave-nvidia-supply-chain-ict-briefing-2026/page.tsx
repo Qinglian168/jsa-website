@@ -172,6 +172,25 @@ export default function CiscoPatchWaveNvidiaSupplyChainICTBriefing2026() {
           </div>
 
           {/* Section 2: NVIDIA supply chain */}
+
+          {/* Figure 1 */}
+          <figure className="my-10">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
+              <img
+                src="/images/news/cisco-patch-wave-nvidia-supply-chain-ict-briefing-2026-hero.png"
+                alt="engineer validating enterprise network hardware in a lab"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <figcaption className="mt-3 text-sm leading-relaxed text-slate-500">
+              <strong className="font-semibold text-slate-700">Figure 1 &mdash; Security Validation Before Shipment:</strong>{" "}
+              A patch advisory changes what a distributor must verify before allocation: firmware level, boot image integrity and documented configuration baselines across Cisco, Fortinet and NVIDIA-powered server builds.
+            </figcaption>
+          </figure>
+
           <div className="mb-14" id="nvidia-supply">
             <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6 flex items-center gap-3">
               <span className="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center text-green-600 font-bold text-lg">2</span>
@@ -355,7 +374,16 @@ export default function CiscoPatchWaveNvidiaSupplyChainICTBriefing2026() {
                   Servers, network switches, wireless WiFi APs, IP phones, GPUs and AI computing chips, firewalls, IPPBX, routers and smart meeting panels, sourced from Cisco, Huawei, HP, Ruckus, Fortinet, Yealink, Grandstream, Fanvil, Ubiquiti, NVIDIA and MikroTik. We support overseas IT integrators, system integrators, weak-current contractors, project dealers, distributors and retailers with consolidated quotations, documented firmware baselines and export-ready documentation.
                 </p>
               </details>
-            </div>
+                          <details className="bg-white rounded-xl border border-border p-5 group">
+                <summary className="font-semibold text-dark cursor-pointer list-none flex justify-between items-center">
+                  How should a distributor verify firmware before shipping patched Cisco or Fortinet equipment?
+                  <svg className="w-5 h-5 text-gray group-open:rotate-180 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
+                </summary>
+                <p className="mt-3 text-gray leading-relaxed">
+                  Request the fixed firmware build from the manufacturer advisory, confirm the exact hardware revision and boot image in the quotation, and keep a documented configuration baseline before allocation. JSA Solution supplies Cisco Catalyst, Firepower and Fortinet FortiGate hardware with documented firmware levels, stock availability and export documentation for overseas integrators.
+                </p>
+              </details>
+</div>
           </div>
 
           {/* CTA */}
@@ -515,7 +543,15 @@ export default function CiscoPatchWaveNvidiaSupplyChainICTBriefing2026() {
                   text: "Servers, network switches, wireless WiFi APs, IP phones, GPUs and AI computing chips, firewalls, IPPBX, routers and smart meeting panels from Cisco, Huawei, HP, Ruckus, Fortinet, Yealink, Grandstream, Fanvil, Ubiquiti, NVIDIA and MikroTik, with consolidated quotations, firmware baselines and export documentation for overseas integrators, contractors and distributors.",
                 },
               },
-            ],
+                          {
+                "@type": "Question",
+                name: "How should a distributor verify firmware before shipping patched Cisco or Fortinet equipment?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Request the fixed firmware build from the manufacturer advisory, confirm the exact hardware revision and boot image in the quotation, and keep a documented configuration baseline before allocation. JSA Solution supplies Cisco Catalyst, Firepower and Fortinet FortiGate hardware with documented firmware levels, stock availability and export documentation for overseas integrators.",
+                },
+              },
+],
           }),
         }}
       />

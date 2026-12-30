@@ -376,6 +376,25 @@ export default function RuijieAllOpticalCampus2026() {
           </div>
         </section>
 
+
+          {/* Figure 1 */}
+          <figure className="my-10">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
+              <img
+                src="/images/news/ruijie-all-optical-wifi7-campus-2026-hero.png"
+                alt="all-optical campus network with Wi-Fi 7 access points"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <figcaption className="mt-3 text-sm leading-relaxed text-slate-500">
+              <strong className="font-semibold text-slate-700">Figure 1 &mdash; All-Optical Backbone to the Campus Edge:</strong>{" "}
+              Fiber to the building and Wi-Fi 7 to the user only work as one design: optical line terminals, aggregation switches and ceiling APs must be planned together so bandwidth does not bottleneck at the last hop.
+            </figcaption>
+          </figure>
+
         {/* Section 2 */}
         <section className="mt-16">
           <h2 className="text-3xl font-bold text-slate-900">

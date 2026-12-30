@@ -838,7 +838,59 @@ export default function NetworkInfrastructure2026Review2027Outlook() {
             </div>
           </div>
 
-          {/* CTA */}
+          
+          {/* Product & Model Coverage for Procurement */}
+          <div className="mb-14" id="product-coverage">
+            <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6">
+              Product &amp; Model Coverage for Procurement
+            </h2>
+            <p className="text-gray leading-relaxed mb-5">
+              2027 budget planning is easiest when every line in the bill of materials maps to a real, quotable series. JSA Solution supplies the full stack behind this forecast &mdash; enterprise switches, Wi-Fi 7 access points, next-generation firewalls, routers, AI servers, optical transceivers and structured cabling &mdash; so allocation, substitution and warranty can be managed under one consolidated quotation rather than five separate vendors.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-border bg-white mb-6">
+              <table className="w-full text-sm">
+                <thead className="bg-slate-50 text-dark">
+                  <tr>
+                    <th className="text-left p-4 font-semibold">Procurement Layer</th>
+                    <th className="text-left p-4 font-semibold">Representative Series &amp; Models JSA Can Quote</th>
+                    <th className="text-left p-4 font-semibold">Buying Intent &amp; Regional Search Terms</th>
+                  </tr>
+                </thead>
+                <tbody className="text-gray">
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Data Center &amp; AI Fabric</td>
+                    <td className="p-4">Cisco Nexus 9500, H3C S6850 Data Center Switch, Juniper EX4650, Cisco Catalyst 9300 Series, Huawei CloudEngine S5731-H Series, Aruba CX 6300 Series</td>
+                    <td className="p-4">400G data center switch forecast 2027, 800GbE spine leaf switch, network switch distributor Germany, AI fabric switch supplier USA</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Campus Access &amp; Wireless</td>
+                    <td className="p-4">Ruijie RG-S2910 Series, Cisco Catalyst 9100 Wi-Fi 7 AP, Aruba AP-735, Ruckus R770, Huawei AirEngine 6776-26HD, Grandstream GWN7670E, 802.3bt PoE++ switch, UPOE, Cat6A, patch panel</td>
+                    <td className="p-4">wireless WiFi AP supplier Kenya, Wi-Fi 7 enterprise WLAN 2027, PoE++ switch distributor UK, multi-gigabit access switch</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Security &amp; Branch Edge</td>
+                    <td className="p-4">Fortinet FortiGate 600F Series, Cisco Firepower 2100 Series, Hillstone A-Series NGFW, Sangfor NGAF, Huawei USG Series, Juniper SRX Series, Cisco Catalyst 8300 Series, Huawei NetEngine AR Series, H3C MSR Series, Juniper MX Series, Cisco ASR 1000 Series, Ruijie RG-RSR Series</td>
+                    <td className="p-4">firewall supplier Europe, NGFW distributor USA, SD-WAN router vendor Malaysia, zero trust security appliance</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Compute, Memory &amp; Optics</td>
+                    <td className="p-4">Dell PowerEdge XE9680, AI server, GPU server, rack server, storage array, DDR5, HBM, NVMe, PCIe Gen5, PCIe Gen6, liquid cooling, direct-to-chip, QSFP-DD, OSFP, QSFP28, SFP+, DAC cable, AOC cable, fiber optic cable, 1.6T optical transceiver, LPO, EML laser</td>
+                    <td className="p-4">optical transceiver supplier USA, GPU server distributor Singapore, server supplier Indonesia, OEM-compatible optics</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Infrastructure &amp; Collaboration</td>
+                    <td className="p-4">server rack, rack cabinet, PDU, UPS, hot aisle containment, Yealink T5 Series IP Phones, Yeastar P-Series PBX, Grandstream UCM Series IP PBX, Poly Studio X Series, Logitech Rally Bar, Horion, MAXHUB, smart meeting panel</td>
+                    <td className="p-4">ICT infrastructure supplier Africa, IP phone supplier Europe, IPPBX vendor South Africa, smart meeting panel supplier UK</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-gray leading-relaxed">
+              For 2027 refreshes, send JSA Solution your bill of materials and target go-live date. We return stock availability, authorized distributor sourcing, compatible transceivers, volume pricing, roster of EOL replacements, CE certification and FCC documentation, plus DHL, FedEx and sea freight options with customs clearance and warranty terms.
+            </p>
+          </div>
+
+{/* CTA */}
           <div className="bg-white rounded-2xl border border-border p-8 text-center mb-14">
             <h3 className="text-xl font-bold text-dark mb-3">
               Planning a 2027 network refresh?

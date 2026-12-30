@@ -526,7 +526,28 @@ export default function SmartMeetingTablets2026() {
           </div>
         </section>
 
-        {/* Back Link */}
+        
+          {/* Quotation CTA */}
+          <div className="bg-white rounded-2xl border border-border p-8 text-center mb-14">
+            <h3 className="text-xl font-bold text-dark mb-3">Equipping multiple meeting rooms this quarter?</h3>
+            <p className="text-gray leading-relaxed mb-6 max-w-2xl mx-auto">Send us your room count, display sizes and collaboration requirements. We will prepare a multi-brand quotation covering smart meeting panels, video bars, IP phones and installation-ready accessories.</p>
+            <div className="flex flex-wrap gap-3 justify-center">
+              <Link
+                href="/contact"
+                className="px-6 py-3 rounded-lg bg-primary text-white font-semibold hover:bg-deepblue transition-colors"
+              >
+                Request a Quotation
+              </Link>
+              <Link
+                href="/products"
+                className="px-6 py-3 rounded-lg border border-primary text-primary font-semibold hover:bg-primary hover:text-white transition-colors"
+              >
+                Browse Collaboration Products
+              </Link>
+            </div>
+          </div>
+
+{/* Back Link */}
         <div className="text-center pt-8 border-t border-gray/10">
           <Link
             href="/events-news"

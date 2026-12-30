@@ -127,6 +127,25 @@ export default function FortinetPatchWavePqcWifi7November2026IctBriefing() {
           </div>
 
           {/* Section 2: Cisco */}
+
+          {/* Figure 1 */}
+          <figure className="my-10">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
+              <img
+                src="/images/news/fortinet-patch-wave-pqc-wifi7-november-2026-hero.png"
+                alt="enterprise optical patching and switch rack"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <figcaption className="mt-3 text-sm leading-relaxed text-slate-500">
+              <strong className="font-semibold text-slate-700">Figure 1 &mdash; Hardware Patch Baselines and Optical Patching:</strong>{" "}
+              A coordinated patch wave is only as fast as the lab that verifies firmware and the stock that holds the fixed build. Imaging a FortiGate or Catalyst stack against a clean optical and cabling baseline prevents a security advisory from turning into a multi-week rollback exercise.
+            </figcaption>
+          </figure>
+
           <div className="mb-14" id="cisco">
             <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6 flex items-center gap-3">
               <span className="w-10 h-10 rounded-lg bg-teal-500/10 flex items-center justify-center text-teal-600 font-bold text-lg">2</span>

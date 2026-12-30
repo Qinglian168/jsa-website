@@ -108,6 +108,25 @@ export default function AIReadyNetworking2026() {
             </p>
           </div>
 
+
+          {/* Figure 1 */}
+          <figure className="my-10">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
+              <img
+                src="/images/news/campus-fabric-slicing-cpo-optics-network-switch-2027-hero.png"
+                alt="high-speed campus switching and optical fiber links"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <figcaption className="mt-3 text-sm leading-relaxed text-slate-500">
+              <strong className="font-semibold text-slate-700">Figure 1 &mdash; Designing an AI-Ready Campus Fabric:</strong>{" "}
+              EVPN-VXLAN segmentation, 802.3bt PoE++ for APs and cameras, and 25GbE to 100GbE uplinks must be specified together, because an AI-ready wireless or security rollout quickly exposes an under-provisioned backbone.
+            </figcaption>
+          </figure>
+
           {/* Section 2: Fortinet */}
           <div className="mb-14">
             <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6 flex items-center gap-3">
@@ -274,7 +293,25 @@ export default function AIReadyNetworking2026() {
                 </summary>
                 <p className="mt-3 text-gray leading-relaxed">SASE (Secure Access Service Edge) converges SD-WAN networking with cloud-native security (SSE) into a unified, subscription-based service. It&apos;s critical for AI deployments because: (1) AI workloads are distributed across cloud, edge, and on-premises — SASE provides consistent security policy enforcement across all locations; (2) AI agents need intent-aware traffic inspection that SASE platforms like Cisco&apos;s now provide; (3) At least 15% of enterprises are moving toward private AI deployments in 2026, requiring the hybrid connectivity that SASE delivers. Enterprise budgets are shifting from discrete branch appliances to SASE/SSE recurring subscriptions.</p>
               </details>
-            </div>
+                          <details className="bg-white rounded-xl border border-border p-5 group">
+                <summary className="font-semibold text-dark cursor-pointer list-none flex justify-between items-center">
+                  What power budget does an AI-ready campus need for Wi-Fi 7 APs and security devices?
+                  <svg className="w-5 h-5 text-gray group-open:rotate-180 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
+                </summary>
+                <p className="mt-3 text-gray leading-relaxed">
+                  Budget 802.3bt PoE++ (up to 90 W per port) for multi-radio Wi-Fi 7 access points, PTZ cameras and edge AI appliances, and specify PoE switches with enough power headroom for full load rather than typical draw. Cisco Catalyst 9300, Huawei CloudEngine S5731-H and Aruba CX 6300 are common choices for AI-ready campus access.
+                </p>
+              </details>
+              <details className="bg-white rounded-xl border border-border p-5 group">
+                <summary className="font-semibold text-dark cursor-pointer list-none flex justify-between items-center">
+                  Can one distributor supply a multi-vendor AI-ready network bill of materials?
+                  <svg className="w-5 h-5 text-gray group-open:rotate-180 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
+                </summary>
+                <p className="mt-3 text-gray leading-relaxed">
+                  Yes. JSA Solution consolidates switches, wireless APs, firewalls, routers, servers, optical transceivers and cabling from Cisco, Huawei, H3C, Ruijie, Juniper, Aruba, Fortinet and Ruckus into one quotation with allocation planning, warranty terms, compatibility checks and global shipping.
+                </p>
+              </details>
+</div>
           </div>
 
           {/* CTA */}
@@ -393,7 +430,23 @@ export default function AIReadyNetworking2026() {
                   text: "SASE converges SD-WAN networking with cloud-native security into a unified service. It's critical for AI because workloads are distributed across cloud, edge, and on-premises — SASE provides consistent security policy across all locations. AI agents need intent-aware traffic inspection, and 15% of enterprises are moving toward private AI deployments requiring hybrid connectivity that SASE delivers.",
                 },
               },
-            ],
+                          {
+                "@type": "Question",
+                name: "What power budget does an AI-ready campus need for Wi-Fi 7 APs and security devices?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Budget 802.3bt PoE++ (up to 90 W per port) for multi-radio Wi-Fi 7 access points, PTZ cameras and edge AI appliances, and specify PoE switches with enough power headroom for full load rather than typical draw. Cisco Catalyst 9300, Huawei CloudEngine S5731-H and Aruba CX 6300 are common choices for AI-ready campus access.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Can one distributor supply a multi-vendor AI-ready network bill of materials?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Yes. JSA Solution consolidates switches, wireless APs, firewalls, routers, servers, optical transceivers and cabling from Cisco, Huawei, H3C, Ruijie, Juniper, Aruba, Fortinet and Ruckus into one quotation with allocation planning, warranty terms, compatibility checks and global shipping.",
+                },
+              },
+],
           }),
         }}
       />

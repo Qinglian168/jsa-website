@@ -483,7 +483,59 @@ export default function CampusRefreshPqcPatchWaveIctProcurementDecember2026() {
             </ul>
           </div>
 
-          {/* Back Link */}
+          
+          {/* Product & Model Coverage for Procurement */}
+          <div className="mb-14" id="product-coverage">
+            <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6">
+              Product &amp; Model Coverage for Procurement
+            </h2>
+            <p className="text-gray leading-relaxed mb-5">
+              A campus refresh is the moment to retire end-of-life hardware, close post-quantum readiness gaps and standardize the firmware baseline across switching, wireless and security. JSA Solution maps each tender line to real series from Cisco, Huawei, H3C, Ruijie, Aruba, Ruckus, Fortinet and Grandstream so one quotation covers the whole campus.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-border bg-white mb-6">
+              <table className="w-full text-sm">
+                <thead className="bg-slate-50 text-dark">
+                  <tr>
+                    <th className="text-left p-4 font-semibold">Procurement Layer</th>
+                    <th className="text-left p-4 font-semibold">Representative Series &amp; Models JSA Can Quote</th>
+                    <th className="text-left p-4 font-semibold">Buying Intent &amp; Regional Search Terms</th>
+                  </tr>
+                </thead>
+                <tbody className="text-gray">
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Core &amp; Aggregation Switching</td>
+                    <td className="p-4">Cisco Catalyst 9400, Cisco Catalyst 9500, Cisco Catalyst 9300 Series, Huawei CloudEngine S5731-H Series, H3C S6850 Data Center Switch, Aruba CX 6300 Series, Juniper EX4650, Ruijie RG-S2910 Series, core switch, aggregation switch, StackWise, IRF, iStack, VSX, EVPN-VXLAN, VXLAN, MACsec</td>
+                    <td className="p-4">network switch distributor Germany, core switch supplier UK, campus LAN switch vendor Malaysia, network switch distributor USA</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Wireless &amp; PoE Edge</td>
+                    <td className="p-4">Wi-Fi 7 access point, Wi-Fi 6E, 802.11be, 802.11ax, 802.11k, 802.11v, 802.11r, 6 GHz, MLO, OFDMA, MU-MIMO, PoE++ switch, 802.3bt, UPOE, Multi-gigabit, PoE injector, wireless controller, Aruba AP-735, Ruckus R770, Huawei AirEngine 6776-26HD, Grandstream GWN7670E</td>
+                    <td className="p-4">wireless WiFi AP supplier Kenya, Wi-Fi 7 AP distributor Europe, PoE++ switch supplier Indonesia, RF planning and heatmap</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Security, PQC &amp; Branch</td>
+                    <td className="p-4">Fortinet FortiGate 600F Series, Cisco Firepower 2100 Series, Juniper SRX Series, Huawei USG Series, Hillstone A-Series NGFW, Sangfor NGAF, next-generation firewall, UTM appliance, VPN gateway, zero trust, SASE, security advisory, CVE, firmware patch, post-quantum cryptography, Cisco Catalyst 8300 Series, Huawei NetEngine AR Series, H3C MSR Series, Ruijie RG-RSR Series</td>
+                    <td className="p-4">firewall supplier Europe, NGFW distributor USA, SD-WAN router supplier South Africa, PQC-ready network vendor</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Cabling, Optics &amp; Power</td>
+                    <td className="p-4">Cat6A, Cat8, fiber optic cable, patch panel, rack cabinet, server rack, PDU, UPS, SFP+, QSFP28, QSFP-DD, optical transceiver, compatible transceivers, 10GbE, 25GbE, 100GbE, 400GbE, VLAN, QoS, IPv6, SNMP, Telemetry</td>
+                    <td className="p-4">structured cabling distributor UK, optical transceiver supplier USA, rack cabinet vendor Nigeria, ICT infrastructure supplier Africa</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Collaboration &amp; Procurement</td>
+                    <td className="p-4">Yealink T5 Series IP Phones, Yeastar P-Series PBX, Grandstream UCM Series IP PBX, IP phone, IPPBX, Poly Studio X Series, Logitech Rally Bar, video conferencing, smart meeting panel, bill of materials, RFQ, EOL, stock availability, lead time, TCO, warranty, authorized distributor, customs clearance</td>
+                    <td className="p-4">IP phone supplier Europe, IPPBX vendor Malaysia, smart meeting panel supplier UK, global shipping via DHL and FedEx</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-gray leading-relaxed">
+              Send JSA Solution your campus inventory and refresh window. We flag end-of-life SKUs, propose like-for-like or upgraded replacements, confirm fixed-security firmware, and consolidate switching, APs, firewalls, optics and cabling into one RFQ with realistic lead times.
+            </p>
+          </div>
+
+{/* Back Link */}
           <div className="text-center">
             <Link
               href="/events-news"

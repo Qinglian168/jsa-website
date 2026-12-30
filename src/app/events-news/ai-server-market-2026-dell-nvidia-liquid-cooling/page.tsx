@@ -610,7 +610,28 @@ export default function AIServerMarket2026() {
           </div>
         </section>
 
-        {/* Back Link */}
+        
+          {/* Quotation CTA */}
+          <div className="bg-white rounded-2xl border border-border p-8 text-center mb-14">
+            <h3 className="text-xl font-bold text-dark mb-3">Planning an AI server or liquid-cooled rack deployment?</h3>
+            <p className="text-gray leading-relaxed mb-6 max-w-2xl mx-auto">Send us your GPU configuration, rack power envelope and target delivery window. JSA Solution returns a multi-vendor quotation with allocation, memory and cooling options and realistic lead times.</p>
+            <div className="flex flex-wrap gap-3 justify-center">
+              <Link
+                href="/contact"
+                className="px-6 py-3 rounded-lg bg-primary text-white font-semibold hover:bg-deepblue transition-colors"
+              >
+                Request a Quotation
+              </Link>
+              <Link
+                href="/products"
+                className="px-6 py-3 rounded-lg border border-primary text-primary font-semibold hover:bg-primary hover:text-white transition-colors"
+              >
+                Browse Server &amp; Infrastructure Products
+              </Link>
+            </div>
+          </div>
+
+{/* Back Link */}
         <div className="text-center pt-8 border-t border-gray/10">
           <Link
             href="/events-news"

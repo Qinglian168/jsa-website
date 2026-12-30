@@ -129,6 +129,25 @@ export default function ChinaHCIMarket2026Q1() {
           </div>
 
           {/* Section 2: Top Vendors */}
+
+          {/* Figure 1 */}
+          <figure className="my-10">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
+              <img
+                src="/images/news/ai-server-datacenter-hero.png"
+                alt="hyperconverged server and storage racks in a data center"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <figcaption className="mt-3 text-sm leading-relaxed text-slate-500">
+              <strong className="font-semibold text-slate-700">Figure 1 &mdash; Hyperconverged Replacement Is a Full-Stack Project:</strong>{" "}
+              Moving off legacy virtualization touches server NICs, storage arrays, 25GbE or 100GbE switching and licence terms at once; a clean BOM avoids paying twice for hardware that cannot be reused.
+            </figcaption>
+          </figure>
+
           <div className="mb-14" id="top-vendors">
             <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6 flex items-center gap-3">
               <span className="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center text-green-600 font-bold text-lg">2</span>

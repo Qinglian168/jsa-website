@@ -128,6 +128,25 @@ export default function AINativeEnterpriseInfrastructure2026() {
           </div>
 
           {/* Section 2: NVIDIA Vera Rubin */}
+
+          {/* Figure 1 */}
+          <figure className="my-10">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
+              <img
+                src="/images/news/network-infrastructure-2026-review-2027-outlook-hero.png"
+                alt="enterprise data center switches and fiber cabling"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <figcaption className="mt-3 text-sm leading-relaxed text-slate-500">
+              <strong className="font-semibold text-slate-700">Figure 1 &mdash; AI-Native Infrastructure Starts at the Fabric:</strong>{" "}
+              GPU utilization is bounded by the network long before it is bounded by compute: lossless Ethernet, 800G interconnects, optical transceivers and PoE-powered edge devices all share the same capacity plan.
+            </figcaption>
+          </figure>
+
           <div className="mb-14" id="nvidia-vera-rubin">
             <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6 flex items-center gap-3">
               <span className="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center text-green-600 font-bold text-lg">2</span>

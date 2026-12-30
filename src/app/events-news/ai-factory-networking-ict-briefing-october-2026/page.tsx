@@ -147,6 +147,25 @@ export default function AIFactoryNetworkingICTBriefingOctober2026() {
           </div>
 
           {/* Section 2: NVIDIA DSX POD */}
+
+          {/* Figure 1 */}
+          <figure className="my-10">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
+              <img
+                src="/images/news/warehouse-factory-wifi-coverage-2026-hero.png"
+                alt="automated high-bay warehouse with wireless access points and AGVs"
+                width={1536}
+                height={1024}
+                loading="lazy"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <figcaption className="mt-3 text-sm leading-relaxed text-slate-500">
+              <strong className="font-semibold text-slate-700">Figure 1 &mdash; Where AI Meets the Factory Floor:</strong>{" "}
+              Pre-integrated AI PODs shorten deployment from months to days, but the plant network still has to carry deterministic traffic across high-bay racking, industrial switches and Wi-Fi 7 access points.
+            </figcaption>
+          </figure>
+
           <div className="mb-14" id="nvidia-dsx">
             <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6 flex items-center gap-3">
               <span className="w-10 h-10 rounded-lg bg-green-500/10 flex items-center justify-center text-green-600 font-bold text-lg">2</span>

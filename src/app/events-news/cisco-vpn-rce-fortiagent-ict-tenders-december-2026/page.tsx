@@ -942,7 +942,80 @@ export default function CiscoVpnRceFortiagentIctTendersDecember2026() {
             </div>
           </div>
 
-          {/* Back to news */}
+          
+          {/* Quotation CTA */}
+          <div className="bg-white rounded-2xl border border-border p-8 text-center mb-14">
+            <h3 className="text-xl font-bold text-dark mb-3">Sending a patch-ready bid for a regional tender?</h3>
+            <p className="text-gray leading-relaxed mb-6 max-w-2xl mx-auto">Share your Cisco VPN, Fortinet security and switching bill of materials. JSA Solution returns fixed-firmware stock availability, allocation options and documented lead times for overseas integrators.</p>
+            <div className="flex flex-wrap gap-3 justify-center">
+              <Link
+                href="/contact"
+                className="px-6 py-3 rounded-lg bg-primary text-white font-semibold hover:bg-deepblue transition-colors"
+              >
+                Request a Quotation
+              </Link>
+              <Link
+                href="/products/networking"
+                className="px-6 py-3 rounded-lg border border-primary text-primary font-semibold hover:bg-primary hover:text-white transition-colors"
+              >
+                Browse Security &amp; Networking
+              </Link>
+            </div>
+          </div>
+
+
+          {/* Product & Model Coverage for Procurement */}
+          <div className="mb-14" id="product-coverage">
+            <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6">
+              Product &amp; Model Coverage for Procurement
+            </h2>
+            <p className="text-gray leading-relaxed mb-5">
+              When a security advisory lands in the middle of a tender, the winning bid is rarely the cheapest line item &mdash; it is the one with a fixed firmware baseline, documented stock availability and a supplier who can quote the entire edge. The table below maps the categories and exact series JSA Solution can consolidate for security-led procurement across overseas integrator and contractor projects.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-border bg-white mb-6">
+              <table className="w-full text-sm">
+                <thead className="bg-slate-50 text-dark">
+                  <tr>
+                    <th className="text-left p-4 font-semibold">Procurement Layer</th>
+                    <th className="text-left p-4 font-semibold">Representative Series &amp; Models JSA Can Quote</th>
+                    <th className="text-left p-4 font-semibold">Buying Intent &amp; Regional Search Terms</th>
+                  </tr>
+                </thead>
+                <tbody className="text-gray">
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Firewalls, VPN &amp; Zero Trust</td>
+                    <td className="p-4">Fortinet FortiGate 600F Series, FortiAgent, Cisco Firepower 2100 Series, Huawei USG Series, Juniper SRX Series, Hillstone A-Series NGFW, Sangfor NGAF, next-generation firewall, UTM appliance, VPN gateway, SSL inspection, IPS, zero trust, SASE, network segmentation</td>
+                    <td className="p-4">firewall supplier Europe, Fortinet distributor USA, NGFW vendor UK, zero trust appliance supplier Germany</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Cisco Secure Routing &amp; Switching</td>
+                    <td className="p-4">Cisco Catalyst 8300 Series, Cisco ASR 1000 Series, Cisco Catalyst 9300 Series, Cisco Catalyst 9400, Cisco Catalyst 9500, Cisco Nexus 9300, IOS XE, StackWise-480, UADP 3.0 ASIC, MACsec, VLAN, QoS, 10GbE, 25GbE, 100GbE, core switch, access switch</td>
+                    <td className="p-4">network switch distributor Germany, enterprise router distributor USA, Cisco authorized distributor Malaysia, BGP/MPLS edge router</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Wireless Edge &amp; PoE</td>
+                    <td className="p-4">Cisco Catalyst 9100, wireless access point, Wi-Fi 7 access point, Wi-Fi 6E, 802.11be, 802.11ax, 6 GHz, 20 MHz channel planning, PoE++ switch, 802.3bt, UPOE, PoE injector, outdoor AP, industrial AP, ceiling AP, wireless controller, cloud management</td>
+                    <td className="p-4">wireless WiFi AP supplier Kenya, wireless AP distributor Malaysia, PoE switch vendor Nigeria, RF planning and site survey</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Unified Communications &amp; Rooms</td>
+                    <td className="p-4">Yealink T5 Series IP Phones, Grandstream GWN7072, Grandstream UCM Series IP PBX, Yeastar P-Series PBX, IP PBX, IPPBX, Poly Studio X Series, Logitech Rally Bar, video conferencing, conference camera, smart meeting panel, headset</td>
+                    <td className="p-4">IP phone supplier Europe, IPPBX distributor South Africa, smart meeting panel vendor UK, conference room kit supplier</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Optics, Cabling &amp; Project Delivery</td>
+                    <td className="p-4">SFP+, QSFP28, QSFP-DD, optical transceiver, compatible transceivers, fiber optic cable, Cat6A, Cat8, patch panel, rack cabinet, PDU, UPS, firmware patch, security advisory, CVE, EOL, bill of materials, RFQ, tender compliance, CE certification, RoHS, technical support</td>
+                    <td className="p-4">ICT infrastructure supplier Africa, wholesale network equipment, project bidding support, global shipping via DHL and FedEx</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-gray leading-relaxed">
+              Send your tender bill of materials and closing date to JSA Solution. We verify fixed firmware builds, confirm spot stock and lead times, flag end-of-life hardware, and export quotation packs with warranty and customs documentation for Europe, Asia-Pacific, the Middle East and Africa.
+            </p>
+          </div>
+
+{/* Back to news */}
           <div className="text-center">
             <Link
               href="/events-news"

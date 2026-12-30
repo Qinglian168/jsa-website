@@ -562,7 +562,59 @@ export default function CampusFabricSlicingCpoOpticsNetworkSwitch2027() {
             </ul>
           </div>
 
-          {/* Back Link */}
+          
+          {/* Product & Model Coverage for Procurement */}
+          <div className="mb-14" id="product-coverage">
+            <h2 className="text-2xl lg:text-3xl font-bold text-dark mb-6">
+              Product &amp; Model Coverage for Procurement
+            </h2>
+            <p className="text-gray leading-relaxed mb-5">
+              Subnet slicing moves expensive resources up the fabric, and co-packaged optics changes the transceiver roadmap &mdash; but neither helps without a supply chain that can quote every layer. JSA Solution covers campus and data center switches, optical interconnects, cooling, security and wireless from one bill of materials.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-border bg-white mb-6">
+              <table className="w-full text-sm">
+                <thead className="bg-slate-50 text-dark">
+                  <tr>
+                    <th className="text-left p-4 font-semibold">Procurement Layer</th>
+                    <th className="text-left p-4 font-semibold">Representative Series &amp; Models JSA Can Quote</th>
+                    <th className="text-left p-4 font-semibold">Buying Intent &amp; Regional Search Terms</th>
+                  </tr>
+                </thead>
+                <tbody className="text-gray">
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Campus Fabric &amp; Slicing</td>
+                    <td className="p-4">Cisco Catalyst 9300 Series, Cisco Catalyst 9400, Cisco Catalyst 9500, Huawei CloudEngine S5731-H Series, Aruba CX 6300 Series, H3C S6850 Data Center Switch, Juniper EX4650, Ruijie RG-S2910 Series, EVPN, VXLAN, EVPN-VXLAN, BGP, IPv4, IPv6, MPLS, SRv6, network segmentation, VLAN, QoS, core switch, access switch</td>
+                    <td className="p-4">network switch distributor Germany, campus fabric supplier USA, EVPN switch vendor UK, network switch distributor Europe</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Data Center &amp; AI Fabric</td>
+                    <td className="p-4">data center switch, spine leaf, AI fabric, AI server, GPU server, liquid cooling, direct-to-chip, 100GbE, 400GbE, 800GbE, 800G, RoCE, RDMA, InfiniBand, NIC, DPU, Cisco Nexus 9500, Dell PowerEdge XE9680, server rack, rack cabinet, PDU, UPS</td>
+                    <td className="p-4">800G data center switch supplier USA, AI fabric distributor Singapore, data center networking vendor Germany, GPU server supplier</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">CPO &amp; Optical Interconnect</td>
+                    <td className="p-4">co-packaged optics, CPO, LPO, silicon photonics, EML laser, 1.6T optical transceiver, 800G optical module, OSFP, QSFP-DD, QSFP28, SFP+, optical transceiver, optical module, DAC cable, AOC cable, fiber optic cable, single-mode fiber, multimode fiber, MPO, LC connector, compatible transceivers</td>
+                    <td className="p-4">optical transceiver supplier USA, CPO optics distributor Asia, 1.6T module vendor Europe, OEM-compatible optics</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Wireless, Security &amp; Power</td>
+                    <td className="p-4">Wi-Fi 7 access point, Wi-Fi 6E, 802.11be, 802.3bt PoE++, UPOE, Multi-gigabit, wireless access point, Fortinet FortiGate 600F Series, Cisco Firepower 2100 Series, Juniper SRX Series, next-generation firewall, MACsec, SASE, zero trust, security advisory, CVE, firmware patch</td>
+                    <td className="p-4">wireless WiFi AP supplier Kenya, firewall supplier Europe, PoE++ switch distributor Malaysia, campus security vendor</td>
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="p-4 font-medium text-dark">Project Execution &amp; Delivery</td>
+                    <td className="p-4">bill of materials, BOM, RFQ, request a quote, quotation, lead time, stock availability, authorized distributor, volume pricing, TCO, SLA, warranty, technical support, EOL, CE certification, FCC certification, RoHS, DHL, FedEx, customs clearance, IP phone, IPPBX, smart meeting panel</td>
+                    <td className="p-4">ICT infrastructure supplier Africa, enterprise networking distributor Europe, IP phone supplier UK, global shipping and customs clearance</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-gray leading-relaxed">
+              Planning a fabric slicing or CPO pilot? Send JSA Solution your topology, port speeds and regional compliance requirements. We consolidate switches, optics, servers, cooling and security into one quotation with allocation, substitution and warranty terms.
+            </p>
+          </div>
+
+{/* Back Link */}
           <div className="text-center">
             <Link
               href="/events-news"
