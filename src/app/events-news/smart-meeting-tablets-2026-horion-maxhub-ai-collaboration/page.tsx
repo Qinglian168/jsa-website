@@ -444,6 +444,58 @@ export default function SmartMeetingTablets2026() {
           </div>
         </section>
 
+
+        {/* Display Procurement Coverage */}
+        <section id="display-procurement" className="mb-12">
+          <h2 className="text-2xl lg:text-3xl font-bold text-primary mb-4">
+            Product &amp; Model Coverage for Display Procurement
+          </h2>
+          <p className="text-lg leading-relaxed text-gray mb-6">
+            Display procurement moves faster when the shortlist maps directly to room size, camera configuration and platform certification. JSA Solution stocks both Horion and MAXHUB families, together with OPS modules, mobile stands, wireless casting adapters and commercial displays, allowing a single quotation to cover a pilot room or a nationwide campus rollout. The matrix below links each deployment tier to the models we can quote and the search phrases procurement teams use in each market.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="w-full text-sm border border-gray/20 rounded-lg overflow-hidden">
+              <thead className="bg-gray/5">
+                <tr>
+                  <th className="text-left px-4 py-3 font-semibold text-gray">Procurement Layer</th>
+                  <th className="text-left px-4 py-3 font-semibold text-gray">Representative Series &amp; Models JSA Can Quote</th>
+                  <th className="text-left px-4 py-3 font-semibold text-gray">Buying Intent &amp; Regional Search Terms</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray/10">
+                <tr>
+                  <td className="px-4 py-3 font-medium text-primary">Executive Boardrooms (98&ndash;110 inch)</td>
+                  <td className="px-4 py-3">MAXHUB V7 Flagship with QD-Mini LED, MAXHUB V7 Video Telepresence, XBoard V7, 5K display, 100% NTSC color gamut, 50MP triple-camera system</td>
+                  <td className="px-4 py-3">110-inch smart meeting panel distributor Europe, QD-Mini LED display supplier Germany, boardroom interactive display vendor UK, interactive flat panel supplier UK</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-primary">Large Conference &amp; Training Rooms (86&ndash;98 inch)</td>
+                  <td className="px-4 py-3">Horion M6A Pro V2 with 72MP ultra-wide main camera and 4K telephoto trio, Horion M7, MAXHUB V7 Video, 16-array microphone, 15m pickup distance</td>
+                  <td className="px-4 py-3">four-camera AI meeting tablet supplier USA, 98-inch interactive flat panel distributor Malaysia, Horion M6A Pro V2 quotation, smart meeting panel supplier Singapore</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-primary">Medium Meeting Rooms (65&ndash;86 inch)</td>
+                  <td className="px-4 py-3">MAXHUB V7 Classic, MAXHUB V7 Standard, Horion M6, 8-array microphone, 12m pickup distance, 4K display, Auto Framing, speaker tracking</td>
+                  <td className="px-4 py-3">75-inch smart meeting panel supplier Singapore, interactive whiteboard distributor Indonesia, meeting room display supplier South Africa, IFPD distributor Germany</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-primary">Huddle Spaces &amp; Hybrid BYOM Corners (55&ndash;65 inch)</td>
+                  <td className="px-4 py-3">Horion M5, MAXHUB V7 Standard, USB-C cable, wireless casting, P2P casting, digital whiteboard, OPS slot, mobile stand</td>
+                  <td className="px-4 py-3">65-inch interactive display vendor Nigeria, BYOM meeting room display distributor Kenya, interactive flat panel supplier Europe, conference room equipment distributor USA</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-primary">Signage, Accessories &amp; Deployment Services</td>
+                  <td className="px-4 py-3">B95K series digital signage, 24H01WH and 27H01QG-Q office monitors, U4 series, LED all-in-one, site assessment, deployment services, extended warranty</td>
+                  <td className="px-4 py-3">digital signage supplier Europe, commercial display distributor Australia, smart meeting panel distributor Europe, video conferencing equipment supplier Malaysia</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-lg leading-relaxed text-gray">
+            Share your floor plan, seat counts and platform preference &mdash; Microsoft Teams Rooms, Zoom Rooms or BYOM &mdash; and our specialists will propose a size-tiered bill of materials, confirm warranty terms and stock availability, and schedule delivery to your site. Mixed-brand orders, spare panels and installation accessories can be consolidated into the same quotation, with global shipping arranged from Shenzhen.
+          </p>
+        </section>
+
         {/* JSA Solution CTA */}
         <section className="mb-12">
           <h2 className="text-2xl lg:text-3xl font-bold text-primary mb-4">

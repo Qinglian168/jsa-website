@@ -439,6 +439,58 @@ export default function ProfessionalAVSolutions2026() {
           </p>
         </section>
 
+
+        {/* AV Procurement Coverage */}
+        <section id="av-procurement" className="mb-12">
+          <h2 className="text-2xl lg:text-3xl font-bold text-primary mb-4">
+            Product &amp; Model Coverage for AV Procurement
+          </h2>
+          <p className="text-lg leading-relaxed text-gray mb-6">
+            Room-by-room standardization only works when every tier of the AV stack has a quotable model behind it. JSA Solution supplies the complete Jabra line &mdash; video bars, room kits, headsets and management licences &mdash; alongside displays, mounts and cabling, so procurement teams can issue one consolidated RFQ for a headquarters rollout or a multi-country refresh. Each row pairs a buying layer with the exact series we stock and the phrases international buyers use when shortlisting suppliers.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="w-full text-sm border border-gray/20 rounded-lg overflow-hidden">
+              <thead className="bg-gray/5">
+                <tr>
+                  <th className="text-left px-4 py-3 font-semibold text-gray">Procurement Layer</th>
+                  <th className="text-left px-4 py-3 font-semibold text-gray">Representative Series &amp; Models JSA Can Quote</th>
+                  <th className="text-left px-4 py-3 font-semibold text-gray">Buying Intent &amp; Regional Search Terms</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray/10">
+                <tr>
+                  <td className="px-4 py-3 font-medium text-primary">Boardrooms &amp; Large Rooms</td>
+                  <td className="px-4 py-3">Jabra PanaCast 55 VBS, Jabra Room Kits in 3-camera and 5-camera configurations, PanaCast 50 Room System, Jabra Scheduler touch panel</td>
+                  <td className="px-4 py-3">boardroom video bar distributor Europe, multi-camera room kit supplier Germany, PanaCast 55 VBS quotation UK, meeting room AV supplier Malaysia</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-primary">Medium Meeting Rooms</td>
+                  <td className="px-4 py-3">PanaCast 50 VBS with 13MP cameras and real-time video stitching, PanaCast 40 VBS, room scheduler, HDMI cable, display cable</td>
+                  <td className="px-4 py-3">180-degree video bar supplier USA, conference camera vendor Singapore, PanaCast 50 VBS distributor Indonesia, AV equipment distributor Germany</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-primary">Huddle Rooms &amp; BYOD Desks</td>
+                  <td className="px-4 py-3">PanaCast 40 VBS, Speak2 75 portable speakerphone, PanaCast 20 4K webcam, USB-C cable, wireless presentation kit</td>
+                  <td className="px-4 py-3">huddle room video bar vendor Singapore, portable speakerphone supplier Nigeria, BYOD meeting room kit distributor Kenya, conference speaker supplier South Africa</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-primary">Personal Audio &amp; Contact Center</td>
+                  <td className="px-4 py-3">Evolve3 75, Evolve3 85, Evolve2 65 Flex, Evolve2 75, Evolve2 85, Evolve2 30 SE, Evolve2 Buds, Engage series, Engage AI, Perform 75, DECT headset, Bluetooth headset, ANC headset</td>
+                  <td className="px-4 py-3">contact center headset supplier Europe, wireless DECT headset distributor UK, Jabra distributor Singapore, office headset wholesale Africa, Jabra distributor Nigeria</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-primary">Fleet Management &amp; Room Intelligence</td>
+                  <td className="px-4 py-3">Jabra+ for admins, Zoom Device Manager, occupancy sensor, people counting, room analytics, Jabra Warranty+, firmware update service</td>
+                  <td className="px-4 py-3">video conferencing equipment supplier Europe, unified communications distributor USA, meeting room AV supplier Australia, room analytics sensor supplier Middle East</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-lg leading-relaxed text-gray">
+            Send your room schedule or seat count and our team will return a model-level bill of materials, confirm stock availability from our Shenzhen warehouse, and advise on lead time, warranty coverage and export documentation for your region. Cross-brand substitution and compatible accessories are quoted on the same document, and orders ship worldwide through our established freight partners.
+          </p>
+        </section>
+
         {/* JSA CTA Section */}
         <section className="mb-12">
           <div className="bg-gradient-to-r from-blue-600 to-indigo-700 rounded-2xl p-8 text-white">

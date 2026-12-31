@@ -80,6 +80,54 @@ STATIC_TERMS = [
     "site survey", "RF planning", "heatmap", "channel planning", "firmware patch",
     "security advisory", "CVE", "EOL", "end of life", "total cost of ownership",
     "TCO", "SLA", "OEM", "OEM-compatible", "original factory sealed",
+    # professional AV & collaborative display categories
+    "video bar", "conference bar", "video conferencing bar", "soundbar",
+    "conference soundbar", "meeting room kit", "room kit", "room scheduler",
+    "touch panel", "room booking panel", "conference camera", "4K webcam",
+    "PTZ camera", "speakerphone", "portable speakerphone", "conference speaker",
+    "beamforming microphone", "beamforming microphone array", "microphone array",
+    "ceiling microphone", "office headset", "wireless headset", "Bluetooth headset",
+    "DECT headset", "ANC headset", "contact center headset", "headset fleet",
+    "interactive display", "interactive flat panel", "interactive flat panel display",
+    "IFPD", "smart meeting panel", "electronic whiteboard", "interactive whiteboard",
+    "digital whiteboard", "LED all-in-one", "commercial display", "digital signage",
+    "office monitor", "smart podium", "OPS slot", "OPS module", "external compute module",
+    "wireless presentation", "wireless casting", "P2P casting", "ultrasonic screen casting",
+    "screen sharing", "AV over IP", "AV-over-IP", "HDMI extender", "HDBaseT",
+    "USB-C cable", "HDMI cable", "display cable",
+    # AV / display specifications & platform terms
+    "4K UHD", "4K resolution", "4K display", "5K display", "8K display",
+    "180-degree panorama", "180-degree field of view", "panoramic video",
+    "real-time video stitching", "intelligent framing", "auto framing",
+    "speaker tracking", "presenter tracking", "gallery mode", "intelligent zoom",
+    "digital zoom", "hybrid zoom", "AI composition", "eye-contact correction",
+    "exposure correction", "AI noise cancellation", "active noise cancellation",
+    "acoustic echo cancellation", "full-duplex audio", "spatial audio",
+    "sound source localization", "voice pickup", "pickup distance",
+    "QD-Mini LED", "Mini LED", "2,000,000:1 contrast ratio", "100% NTSC",
+    "Delta E", "Google EDLA", "EDLA certification", "Teams certification",
+    "Zoom certification", "Microsoft Teams Rooms", "Teams Rooms", "Zoom Rooms",
+    "BYOM", "BYOD", "Microsoft Copilot", "AI meeting assistant",
+    "real-time transcription", "multilingual translation", "live captioning",
+    "structured meeting minutes", "action item extraction", "occupancy sensor",
+    "people counting", "room analytics", "room insights", "device management",
+    "firmware update", "whiteboard sharing", "smart whiteboard", "edge AI",
+    "on-device edge AI", "SIP", "H.323", "RTSP", "NDI", "Dante", "AES67",
+    "H.264", "H.265", "USB-C", "HDMI 2.1", "Bluetooth 5.3",
+    # real AV / meeting display models & families
+    "PanaCast 55 VBS", "PanaCast 50 VBS", "PanaCast 40 VBS", "PanaCast 20",
+    "PanaCast 50 Room System", "Jabra Room Kits", "Jabra Scheduler",
+    "Jabra+ for admins", "Jabra Warranty+", "Zoom Device Manager",
+    "Evolve3 75", "Evolve3 85", "Evolve2 65 Flex", "Evolve2 75", "Evolve2 85",
+    "Evolve2 30 SE", "Evolve2 Buds", "Engage series", "Engage AI", "Speak2 75",
+    "Perform 75", "Horion M6A Pro V2", "Horion M7", "Horion M5",
+    "MAXHUB V7 Standard", "MAXHUB V7 Classic", "MAXHUB V7 Video",
+    "MAXHUB V7 Video Telepresence", "MAXHUB V7 Flagship", "XBoard V7",
+    "U4 series", "B95K series", "24H01WH", "27H01QG-Q",
+    "72MP ultra-wide main camera", "50MP triple-camera system",
+    "48MP single camera", "8-array microphone", "16-array microphone",
+    "12m pickup distance", "15m pickup distance", "13MP cameras",
+    "Sony sensor", "VCS biomimetic eye technology", "site assessment",
 ]
 
 REGIONS = [
@@ -93,11 +141,18 @@ GEO_BUYER_TERMS = [
     "network switch distributor", "firewall supplier", "wireless AP supplier",
     "server supplier", "router distributor", "IP phone supplier", "GPU distributor",
     "optical transceiver supplier", "ICT infrastructure supplier", "network equipment distributor",
+    "video conferencing equipment supplier", "AV equipment distributor",
+    "meeting room AV supplier", "interactive flat panel supplier",
+    "smart meeting panel distributor", "conference room equipment distributor",
+    "unified communications distributor", "Jabra distributor",
 ]
 
 # Words too generic to count as a product-relevant search keyword on their own.
+# Brand names are legitimate high-frequency subjects, not keyword stuffing.
 GENERIC = {"PoE", "PON", "OLT", "ONT", "UPS", "PDU", "VLAN", "QoS", "CVE", "BOM", "TCO",
-           "SLA", "OEM", "EOL", "RFQ", "MPLS", "BGP", "IPv6", "IPv4", "SNMP", "CE", "FCC"}
+           "SLA", "OEM", "EOL", "RFQ", "MPLS", "BGP", "IPv6", "IPv4", "SNMP", "CE", "FCC",
+           "Jabra", "Horion", "MAXHUB", "Cisco", "Huawei", "H3C", "Ruijie", "Fortinet",
+           "Yealink", "Poly", "Logitech", "Grandstream", "Aruba", "Juniper", "Dell", "NVIDIA"}
 
 
 def extract_vocabulary():
@@ -235,9 +290,17 @@ def main():
         cta = bool(re.search(r'href="/contact"|Request a Quotation|Request a Quote|Contact JSA|Get a Quote', raw, re.I))
         # Brands and common tech terms may recur often in a 3,000-word brief;
         # only flag short phrases or long-tail phrases repeated unnaturally.
+        # Exact model names that contain digits (e.g. "PanaCast 55 VBS") are the
+        # article's subject and get a higher ceiling than generic long phrases.
+        def _ceiling(term):
+            words = len(term.split())
+            if words <= 2:
+                return 30
+            return 25 if re.search(r"\d", term) else 10
+
         stuffed = [
             t for t, c in counts.items()
-            if (c > 25 if len(t.split()) <= 2 else c > 8) and t not in GENERIC
+            if c > _ceiling(t) and t not in GENERIC
         ]
 
         print(f"{slug[:62]:<62} {len(found):>5} {len(mk):>5} {best:>5.1%} {'OK' if cta else 'NO':>4}")
